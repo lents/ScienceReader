@@ -1,0 +1,33 @@
+{
+  "done": true,
+  "split": "dev",
+  "title": "Machine learning of the prime distribution",
+  "authors": ["Alexander Kolpakov", "A. Alistair Rocke"],
+  "year": 2024,
+  "doi": "10.1371/journal.pone.0301240",
+  "journal": "PLOS ONE",
+  "sample_size": null,
+  "results": [
+    { "value": "426", "what": "number" },
+    { "value": "0.25", "what": "order" },
+    { "value": "230000", "what": "number of primes for N=18" },
+    { "value": "2390144", "what": "number of composites for N=18" },
+    { "value": "2620144", "what": "total integers for N=18" },
+    { "value": "100770871", "what": "number of primes for N=24" },
+    { "value": "1506990345", "what": "number of composites for N=24" },
+    { "value": "1607770216", "what": "total integers for N=24" },
+    { "value": "0.0", "what": "D'Agostino-Pearson p-value, Erdos-Kac normality test (N=24-bit integers)" },
+    { "value": "0.4657", "what": "D'Agostino-Pearson p-value, CLT normality test (2^16 binomial samples)" },
+    { "value": "0.029628", "what": "XGBoost confusion matrix: Prime/Prime rate (N=18)" },
+    { "value": "0.022326", "what": "XGBoost confusion matrix: Prime/Prime rate (N=24)" },
+    { "value": "0.638886", "what": "XGBoost confusion matrix: Composite/Composite rate (N=18)" },
+    { "value": "0.273278", "what": "XGBoost confusion matrix: Composite/Prime false positive rate (N=18)" },
+    { "value": "0.058209", "what": "XGBoost confusion matrix: Prime/Composite false negative rate (N=18)" },
+    { "value": "0.635707", "what": "XGBoost confusion matrix: Composite/Composite rate (N=24)" },
+    { "value": "0.300054", "what": "XGBoost confusion matrix: Composite/Prime false positive rate (N=24)" },
+    { "value": "0.041912", "what": "XGBoost confusion matrix: Prime/Composite false negative rate (N=24)" },
+    { "value": "0.05", "what": "semi-prime false positive rate (N=426 bits, Blake 2023)" }
+  ],
+  "also_ok": [],
+  "notes": ""
+}

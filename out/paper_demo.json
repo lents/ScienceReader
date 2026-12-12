@@ -1,0 +1,58 @@
+{
+  "title": "Effect of Spaced Retrieval Practice on Vocabulary Retention in Adult Learners",
+  "authors": [
+    "Anna Kowalski",
+    "Dmitri Volkov",
+    "Mei Tanaka"
+  ],
+  "year": 2024,
+  "doi": "10.1234/jedpsy.2024.0416",
+  "journal": null,
+  "sample_size": "248",
+  "main_result": "71.4% of words after four weeks",
+  "results": [
+    {
+      "name": "retention, spaced group",
+      "value": "71.4%",
+      "quote": "The spaced group retained 71.4% of words after four weeks, compared with 58.9% in the massed group."
+    },
+    {
+      "name": "retention, massed group",
+      "value": "58.9%",
+      "quote": "The spaced group retained 71.4% of words after four weeks, compared with 58.9% in the massed group."
+    },
+    {
+      "name": "p-value",
+      "value": "0.16",
+      "quote": "The difference was statistically significant (p = 0.016)."
+    },
+    {
+      "name": "effect size (Cohen's d)",
+      "value": "0.42",
+      "quote": "The effect size was d = 0.42."
+    }
+  ],
+  "sections": [
+    "Abstract",
+    "1. Introduction",
+    "2. Methods",
+    "3. Results",
+    "4. Discussion",
+    "References"
+  ],
+  "tables": 0,
+  "confidence": 0.83,
+  "checks": [
+    "title found in text",
+    "DOI well-formed and present in text"
+  ],
+  "needs_review": [
+    {
+      "field": "results[2] p-value",
+      "reason": "value '0.16' not in its own quote",
+      "severity": "critical"
+    }
+  ],
+  "reviewed": false,
+  "audit": []
+}

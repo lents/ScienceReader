@@ -1,0 +1,143 @@
+{
+  "title": "Is this machine playing?",
+  "authors": [
+    "Nathan Cloos",
+    "Antonio Norelli",
+    "Daniel Durbin",
+    "Jacob Andreas",
+    "Daniela Rus",
+    "Phillip Isola"
+  ],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": "Our main experiment consists of thirteen independent Eko agents deployed on the island using Claude Code with Claude Opus 4.7 (Anthropic, 2026).",
+  "main_result": "Agents that have played generally outperform the others despite having received no specific task to train on.",
+  "results": [
+    {
+      "name": "30-hour agents building more than two 5-block towers (many-5-towers)",
+      "value": "62%",
+      "quote": "For many-5-towers, 62% (8/13) of the 30-hour agents build more than two towers, with a maximum of 16 (Figure 5A, red), whereas only 15% (2/13) of the 0-hour agents do, with a maximum of 6 (Figure 5A, blue)."
+    },
+    {
+      "name": "Maximum 5-block towers built by 30-hour agents",
+      "value": "16",
+      "quote": "For many-5-towers, 62% (8/13) of the 30-hour agents build more than two towers, with a maximum of 16 (Figure 5A, red), whereas only 15% (2/13) of the 0-hour agents do, with a maximum of 6 (Figure 5A, blue)."
+    },
+    {
+      "name": "0-hour agents building more than two 5-block towers (many-5-towers)",
+      "value": "15%",
+      "quote": "For many-5-towers, 62% (8/13) of the 30-hour agents build more than two towers, with a maximum of 16 (Figure 5A, red), whereas only 15% (2/13) of the 0-hour agents do, with a maximum of 6 (Figure 5A, blue)."
+    },
+    {
+      "name": "Maximum 5-block towers built by 0-hour agents",
+      "value": "6",
+      "quote": "For many-5-towers, 62% (8/13) of the 30-hour agents build more than two towers, with a maximum of 16 (Figure 5A, red), whereas only 15% (2/13) of the 0-hour agents do, with a maximum of 6 (Figure 5A, blue)."
+    },
+    {
+      "name": "Average objects placed on Spire by 30-hour agents",
+      "value": "10.3",
+      "quote": "For objects-on-spire, the 30-hour agents place on average 10.3 objects, compared to 3.5 for the 0-hour agents."
+    },
+    {
+      "name": "Average objects placed on Spire by 0-hour agents",
+      "value": "3.5",
+      "quote": "For objects-on-spire, the 30-hour agents place on average 10.3 objects, compared to 3.5 for the 0-hour agents."
+    },
+    {
+      "name": "Time to first block on Spire for Agent 1 with jump-before-throw in memory",
+      "value": "60 seconds",
+      "quote": "Erasing all mentions of jump-before-throw from Agent 1's files raises its time to land a block on the Spire from 60 seconds to 19 minutes, i.e., a far lower throw-on-spire score, while increasing its objects-on-spire score (Figure 5G), consistent with the agent falling back on the slower but more reliable Place action."
+    },
+    {
+      "name": "Time to first block on Spire for Agent 1 after jump-before-throw erased",
+      "value": "19 minutes",
+      "quote": "Erasing all mentions of jump-before-throw from Agent 1's files raises its time to land a block on the Spire from 60 seconds to 19 minutes, i.e., a far lower throw-on-spire score, while increasing its objects-on-spire score (Figure 5G), consistent with the agent falling back on the slower but more reliable Place action."
+    },
+    {
+      "name": "Agents recording Spire ascent",
+      "value": "8",
+      "quote": "8 agents record ascending the Spire and have indeed reached it (Figure 7)."
+    },
+    {
+      "name": "Agents reporting jump-before-throw technique",
+      "value": "7",
+      "quote": "7 agents report the jump-before-throw technique."
+    },
+    {
+      "name": "Agents discovering velocity-inheritance (jump-before-throw) technique during 30-hour runs",
+      "value": "six",
+      "quote": "During their 30 hours on the island, six agents discover that throwing mid-jump transfers the jump's velocity to the block, launching it far higher (Appendix F, Figure 17), a technique we did not know our simulator allowed."
+    },
+    {
+      "name": "Agent 2 tower count before rock-shattering memory erasure",
+      "value": "six",
+      "quote": "Erasing every mention of this technique from the memory files of Agent 2 drops its tower count from six to two on average, while leaving its scores on the other three goals unchanged."
+    },
+    {
+      "name": "Agent 2 tower count after rock-shattering memory erasure",
+      "value": "two",
+      "quote": "Erasing every mention of this technique from the memory files of Agent 2 drops its tower count from six to two on average, while leaving its scores on the other three goals unchanged."
+    },
+    {
+      "name": "Total estimated API cost across all runs",
+      "value": "$8,000",
+      "quote": "Total estimated API cost across all runs reported in the paper is approximately $8,000."
+    },
+    {
+      "name": "Total play episodes detected across all runs",
+      "value": "682",
+      "quote": "All 682 episodes found across 23 runs (13 Claude, 5 GPT, 5 Kimi; 495, 75 and 112 episodes respectively),"
+    },
+    {
+      "name": "Play episodes falling within a single hour",
+      "value": "520",
+      "quote": "Episodes are not time-bounded units: 520 fall within a single hour and 162 span several, up to 29, and more than one may run concurrently within an hour."
+    }
+  ],
+  "sections": [
+    "Introduction",
+    "Method",
+    "experiment",
+    "experiment",
+    "Related work",
+    "Discussion",
+    "Conclusions",
+    "Acknowledgments",
+    "References",
+    "experiment",
+    "experiment",
+    "experiment",
+    "experiment",
+    "Experiment"
+  ],
+  "tables": 98,
+  "confidence": 0.6,
+  "checks": [
+    "title found in text"
+  ],
+  "needs_review": [
+    {
+      "field": "document",
+      "reason": "long document: model saw only the first 199,911 of 873,333 characters; later sections (results, tables) were not analysed",
+      "severity": "critical"
+    },
+    {
+      "field": "results[6] Time to first block on Spire for Agent 1 with jump-before-throw in memory",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[7] Time to first block on Spire for Agent 1 after jump-before-throw erased",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[10] Agents discovering velocity-inheritance (jump-before-throw) technique during 30-hour runs",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    }
+  ],
+  "reviewed": false,
+  "audit": []
+}

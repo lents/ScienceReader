@@ -1,0 +1,4 @@
+{
+  "reasoning": "The claim states: 'Training perception models on our translated videos instead of raw simulator renders improves detection AP50 on nuImages from 35.1 to 40.6 and segmentation mIoU on Cityscapes from 32.4 to 40.8.'\n\nChecking against the paper:\n\n1. 'detection AP50 on nuImages from 35.1 to 40.6' — Table IV row (a) Render shows AP50 = 35.1, row (e) Ours shows AP50 = 40.6. The abstract also states: 'improves detection AP50 on nuImages from 35.1 to 40.6'. This is directly supported.\n\n2. 'segmentation mIoU on Cityscapes from 32.4 to 40.8' — Table IV row (a) Render shows mIoU = 32.4, row (e) Ours shows mIoU = 40.8. The abstract also states: 'segmentation mIoU on Cityscapes from 32.4 to 40.8'. This is directly supported.\n\nThe claim is essentially a verbatim reproduction of a sentence from the abstract. Every number and direction of improvement matches exactly what is reported in both the abstract and Table IV.",
+  "verdict": "PASS"
+}

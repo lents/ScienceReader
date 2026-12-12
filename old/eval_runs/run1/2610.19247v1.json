@@ -1,0 +1,170 @@
+{
+  "title": "COPY-PASTE LANGUAGE MODELS",
+  "authors": [
+    "Nathan Godey",
+    "Yoav Artzi"
+  ],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": "We pretrain models ranging from 135M to 1.7B parameters on up to 200B tokens of FineWeb-Edu data (Lozhkov et al., 2024).",
+  "main_result": "CPLMs converge faster, reaching the final loss of their vanilla counterparts up to 2× faster, and improve perplexity at every scale and on every backbone, by 0.5–1.5 points on out-of-distribution FinePDFs documents at 1.7B scale.",
+  "results": [
+    {
+      "name": "Share of tokens in FineWeb-Edu appearing earlier in context",
+      "value": "∼60%",
+      "quote": "∼60% of the tokens in FineWeb-Edu (Lozhkov et al., 2024), a popular pre-training corpus, already appear earlier in their 4k-token context."
+    },
+    {
+      "name": "NanoGPT speedrun record improvement",
+      "value": "11.3%",
+      "quote": "CPLMs demonstrate significant benefits even in extremely optimized environments: CPLMs improve on the prior NanoGPT speedrun (Jordan et al., 2024) record by 11.3%, achieving the largest architecture-centric speed-up – and second largest overall – since December 2024."
+    },
+    {
+      "name": "Memory reduction: SW CPLM vs full-attention LM per token",
+      "value": "12×",
+      "quote": "The 1.7B SW CPLM matches the Full LM with 12× less memory at 4k tokens, as it only caches one copy key per token beyond its window."
+    },
+    {
+      "name": "Faster convergence of SW CPLM at 1.7B scale",
+      "value": "2×",
+      "quote": "reaching the final loss of vanilla models 1.25× faster in the Full and Hybrid attention setups, and 2× faster in the Sliding Window (SW) setup at 1.7B scale."
+    },
+    {
+      "name": "Faster convergence of Full/Hybrid CPLM at 1.7B scale",
+      "value": "1.25×",
+      "quote": "reaching the final loss of vanilla models 1.25× faster in the Full and Hybrid attention setups, and 2× faster in the Sliding Window (SW) setup at 1.7B scale."
+    },
+    {
+      "name": "Average accuracy improvement on synthetic long-context tasks",
+      "value": "+7.5",
+      "quote": "we show that our base 1.7B CPLMs outperform their vanilla counterparts on both synthetic tasks (Hsieh et al., 2024; Kuratov et al., 2024) by +7.5 average points, and on LongBench (Bai et al., 2024) by +4.1 average points."
+    },
+    {
+      "name": "Average accuracy improvement on LongBench",
+      "value": "+4.1",
+      "quote": "we show that our base 1.7B CPLMs outperform their vanilla counterparts on both synthetic tasks (Hsieh et al., 2024; Kuratov et al., 2024) by +7.5 average points, and on LongBench (Bai et al., 2024) by +4.1 average points."
+    },
+    {
+      "name": "Needle-in-haystack average accuracy: SW Vanilla",
+      "value": "14.3",
+      "quote": "The gain is small for Full attention (49.7 →54.8), large for Hybrid 3:1 (58.2 →83.6), and very large for SW (14.3 →99.4)."
+    },
+    {
+      "name": "Needle-in-haystack average accuracy: SW CPLM",
+      "value": "99.4",
+      "quote": "The gain is small for Full attention (49.7 →54.8), large for Hybrid 3:1 (58.2 →83.6), and very large for SW (14.3 →99.4)."
+    },
+    {
+      "name": "Needle-in-haystack average accuracy: Hybrid 3:1 Vanilla",
+      "value": "58.2",
+      "quote": "The gain is small for Full attention (49.7 →54.8), large for Hybrid 3:1 (58.2 →83.6), and very large for SW (14.3 →99.4)."
+    },
+    {
+      "name": "Needle-in-haystack average accuracy: Hybrid 3:1 CPLM",
+      "value": "83.6",
+      "quote": "The gain is small for Full attention (49.7 →54.8), large for Hybrid 3:1 (58.2 →83.6), and very large for SW (14.3 →99.4)."
+    },
+    {
+      "name": "Needle-in-haystack average accuracy: Full Vanilla",
+      "value": "49.7",
+      "quote": "The gain is small for Full attention (49.7 →54.8), large for Hybrid 3:1 (58.2 →83.6), and very large for SW (14.3 →99.4)."
+    },
+    {
+      "name": "Needle-in-haystack average accuracy: Full CPLM",
+      "value": "54.8",
+      "quote": "The gain is small for Full attention (49.7 →54.8), large for Hybrid 3:1 (58.2 →83.6), and very large for SW (14.3 →99.4)."
+    },
+    {
+      "name": "Gradient norm lost in LM head",
+      "value": "99%",
+      "quote": "The LM heads lose over 99% of the gradient norm, in line with Godey & Artzi (2026)."
+    },
+    {
+      "name": "Gradient norm conserved by CP head at early positions",
+      "value": "85%",
+      "quote": "Even if the compression level on the CP head keys pathway remains close to the random reference, their smaller shape lets them conserve up to 85% of the gradient norm at early positions."
+    },
+    {
+      "name": "Vanilla model accuracy on SpamLang at 512k vocabulary",
+      "value": "34%",
+      "quote": "As reported in Godey & Artzi (2026), vanilla models fail to reach strong performance for larger vocabularies (34% accuracy at 512k)."
+    },
+    {
+      "name": "Cache size reduction: CPLM CP keys vs full KV cache in RAG",
+      "value": "50×",
+      "quote": "these keys alone keep 90–97% of their accuracy with 5 distractors and degrade gracefully as distractors grow, still reaching 34–38% EM with 500 distractors, on par with or above every model that sees the documents in KV cache, while using a 50× smaller cache than a Full model."
+    },
+    {
+      "name": "CPLM training throughput at 1.7B relative to vanilla",
+      "value": "97%",
+      "quote": "At 1.7B, CPLMs train at 97% of the vanilla throughput, and the gap closes with scale: at 9B and 30B, the difference is within 1%, i.e. at the level of run-to-run variation."
+    },
+    {
+      "name": "SFT math improvement: full-attention CPLM (average points)",
+      "value": "+3.9",
+      "quote": "For mathematical tasks, CPLMs outperform their Vanilla baselines by +3.9 average points for full-attention models, and +7.9 for sliding window models."
+    },
+    {
+      "name": "SFT math improvement: SW CPLM (average points)",
+      "value": "+7.9",
+      "quote": "For mathematical tasks, CPLMs outperform their Vanilla baselines by +3.9 average points for full-attention models, and +7.9 for sliding window models."
+    },
+    {
+      "name": "Induction head count in CPLM backbone at T=128",
+      "value": "4",
+      "quote": "CPLM backbones contain 4 induction heads at T=128, against 13–15 for vanilla models, and usually concentrate induction in a single sharp head."
+    },
+    {
+      "name": "CP head parameter overhead at 1.7B scale",
+      "value": "0.5%",
+      "quote": "The CP head adds two lightweight projection matrices and negligible parameter and compute overheads (resp. 0.5% and 3% at 1.7B scale, and below 1% of training throughput at 9B and 30B; Appendix B)."
+    },
+    {
+      "name": "CP head compute overhead at 1.7B scale",
+      "value": "3%",
+      "quote": "The CP head adds two lightweight projection matrices and negligible parameter and compute overheads (resp. 0.5% and 3% at 1.7B scale, and below 1% of training throughput at 9B and 30B; Appendix B)."
+    },
+    {
+      "name": "CPLM improvement over vanilla (nats per token, full CPLM)",
+      "value": "0.031",
+      "quote": "The CPLM improves on the vanilla model by 0.031 nats per token (0.49 PPL), against 0.008 nats (0.12 PPL) with the stop-gradient, i.e. about 25% of the full effect."
+    },
+    {
+      "name": "CPLM improvement over vanilla (nats per token, stop-gradient ablation)",
+      "value": "0.008",
+      "quote": "The CPLM improves on the vanilla model by 0.031 nats per token (0.49 PPL), against 0.008 nats (0.12 PPL) with the stop-gradient, i.e. about 25% of the full effect."
+    }
+  ],
+  "sections": [
+    "Abstract",
+    "ABSTRACT",
+    "INTRODUCTION",
+    "METHOD",
+    "Ablations",
+    "RELATED WORK",
+    "CONCLUSION",
+    "ACKNOWLEDGEMENTS",
+    "REFERENCES",
+    "ABLATIONS",
+    "Method",
+    "Results.",
+    "Results.",
+    "Results.",
+    "Results."
+  ],
+  "tables": 16,
+  "confidence": 0.92,
+  "checks": [
+    "title found in text"
+  ],
+  "needs_review": [
+    {
+      "field": "results[16] Cache size reduction: CPLM CP keys vs full KV cache in RAG",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    }
+  ],
+  "reviewed": false,
+  "audit": []
+}

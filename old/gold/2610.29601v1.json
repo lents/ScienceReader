@@ -1,0 +1,27 @@
+{
+  "done": true,
+  "split": "dev",
+  "title": "Stochastic resonance in time-delayed bistable active particles",
+  "authors": ["Antonio A. Valido", "Mattia Coccolo", "Miguel A.F. Sanjuán"],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": null,
+  "results": [
+    { "value": "4", "what": "representative points in the resonant region used for the convergence study" },
+    { "value": "40", "what": "smallest nested ensemble size Nsim (stochastic trajectories) in the convergence study" },
+    { "value": "100", "what": "nested ensemble size Nsim (stochastic trajectories) in the convergence study" },
+    { "value": "200", "what": "nested ensemble size Nsim (stochastic trajectories) in the convergence study" },
+    { "value": "400", "what": "nested ensemble size Nsim (stochastic trajectories) in the convergence study" },
+    { "value": "800", "what": "largest nested ensemble size Nsim (stochastic trajectories) in the convergence study" },
+    { "value": "0.14", "what": "SPA resonance peak location, lower bound (normalized active-noise strength)" },
+    { "value": "0.18", "what": "SPA resonance peak location, upper bound (normalized active-noise strength)" },
+    { "value": "80", "what": "trajectory escape convergence threshold (%)" },
+    { "value": "1.4", "what": "intermediate active-noise correlation time (beyond-perturbative regime)" },
+    { "value": "1.4", "what": "intermediate normalized time delay (beyond-perturbative regime)" },
+    { "value": "0.01", "what": "driving frequency (Hz) in analytical and numerical studies" },
+    { "value": "0.01", "what": "periodic force amplitude (N) in numerical simulations" }
+  ],
+  "also_ok": [],
+  "notes": ""
+}

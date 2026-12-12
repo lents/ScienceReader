@@ -1,0 +1,40 @@
+{
+  "title": "Direct Access to Nuclear Photon TMDs with In Situ Probes in Ultraperipheral Heavy-Ion Collisions",
+  "authors": [
+    "Cong Li"
+  ],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": null,
+  "main_result": "At fixed photon momentum, the cross section ratio therefore yields nγ = R − 1, without an assumed global parametrization of the target distribution.",
+  "results": [
+    {
+      "name": "Tagged photon rapidity threshold",
+      "value": "3",
+      "quote": "For a tagged photon with yγ > 3, its opening angle with either central massless lepton is approximately 35◦ or larger, avoiding photon emission collinear to a lepton."
+    },
+    {
+      "name": "Minimum photon–lepton opening angle",
+      "value": "35◦",
+      "quote": "For a tagged photon with yγ > 3, its opening angle with either central massless lepton is approximately 35◦ or larger, avoiding photon emission collinear to a lepton."
+    },
+    {
+      "name": "Central lepton rapidity requirement",
+      "value": "1",
+      "quote": "In the same reference frame, we require |y1| < 1 and |y2| < 1 and impose nonzero lepton-transverse-momentum and photon-energy thresholds."
+    }
+  ],
+  "sections": [
+    "INTRODUCTION"
+  ],
+  "tables": 0,
+  "confidence": 0.95,
+  "checks": [
+    "title found in text",
+    "all 3 numeric results grounded in text"
+  ],
+  "needs_review": [],
+  "reviewed": false,
+  "audit": []
+}

@@ -1,0 +1,32 @@
+{
+  "done": true,
+  "split": "dev",
+  "title": "When Are We Near Nash? Certifying Solutions in General-Sum Games",
+  "authors": ["Boning Li1", "Longbo Huang1"],
+  "year": 2026,
+  "doi": null,
+  "journal": "Decision Intelligence Lab",
+  "sample_size": null,
+  "results": [
+    { "value": "89", "what": "% of the 64 biased Leduc instances solved at threshold 1e-5 by the pool of sixteen training-free solvers (matches the trajectory-minimum union)" },
+    { "value": "92", "what": "% of the 64 pre-registered held-out instances solved by the same protocol" },
+    { "value": "89", "what": "% solved on a third set of 64 instances that no earlier stage used" },
+    { "value": "57", "what": "in-sample solves certified by the zero-best-response certificate (all of them)" },
+    { "value": "57", "what": "fresh-set solves certified by the zero-best-response certificate (all of them)" },
+    { "value": "58", "what": "held-out solves certified by the zero-best-response certificate (of 59)" },
+    { "value": "1.4", "what": "median factor by which the exact-comparator refinement tracks the true gap, over the 36 instances whose selected gap is above 1e-12" },
+    { "value": "96", "what": "% solved by the meta-trained method under the trajectory-minimum protocol" },
+    { "value": "96", "what": "NPCFR+ reported solve rate (%), biased Leduc, threshold 1e-5" },
+    { "value": "16", "what": "PCFR+ reported solve rate (%), biased Leduc, threshold 1e-5" },
+    { "value": "84", "what": "7-solver original pool in-sample solve rate (%), threshold 1e-5" },
+    { "value": "2.83", "what": "HS-PCFR+ C1 certificate value (x1e-6), 3-player Leduc" },
+    { "value": "1.27", "what": "C1 median tightness (x) over all biased-Leduc checkpoints above 1e-12" },
+    { "value": "354", "what": "factor (x) by which the 16-solver certificate is below the 3-player NPCFR+ comparator" },
+    { "value": "56", "what": "Stage 1 held-out solves out of 64 (7-solver pool, C1 selection)" },
+    { "value": "59", "what": "Stage 2 held-out solves out of 64 (16-solver pool, C1 selection)" },
+    { "value": "21.7", "what": "accumulator bookkeeping (% of instrumented run)" },
+    { "value": "1.9", "what": "aligned certificate median tightness (x) at selected iterate" }
+  ],
+  "also_ok": [],
+  "notes": ""
+}

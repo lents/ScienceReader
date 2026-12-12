@@ -1,0 +1,83 @@
+{
+  "title": "Stochastic resonance in time-delayed bistable active particles",
+  "authors": [
+    "Antonio A. Valido",
+    "Mattia Coccolo",
+    "Miguel A.F. Sanjuán"
+  ],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": null,
+  "main_result": "We show that a moderate increase in the active-noise correlation time can enhance the stochastic-resonance response, in marked contrast to previous results for overdamped passive systems driven by colored noise.",
+  "results": [
+    {
+      "name": "SPA resonance peak location (lower bound, normalized active-noise strength)",
+      "value": "0.14",
+      "quote": "with the resonance peak occurring at intermediate values of the normalized active-noise strength, Dan/ p m(α − γ) ∆U ≈ 0.14–0.18"
+    },
+    {
+      "name": "SPA resonance peak location (upper bound, normalized active-noise strength)",
+      "value": "0.18",
+      "quote": "with the resonance peak occurring at intermediate values of the normalized active-noise strength, Dan/ p m(α − γ) ∆U ≈ 0.14–0.18"
+    },
+    {
+      "name": "Numerical simulation time step",
+      "value": "10−3",
+      "quote": "A fixed time step of dt = 10−3 is employed throughout the simulations, while the active noise is propagated using its exact discrete-time update, thereby preserving its prescribed correlation time."
+    },
+    {
+      "name": "Minimum asymptotic integration time (in units of 2π/Ω)",
+      "value": "100",
+      "quote": "The dynamics is integrated over a sufficiently long time, T∞ ≥ 100 2π/Ω, to ensure that the system reaches its asymptotic periodic state."
+    },
+    {
+      "name": "Trajectory escape convergence threshold",
+      "value": "80%",
+      "quote": "Parameter sets for which fewer than 80% of the trajectories escape are discarded from the quantitative analysis of λac."
+    },
+    {
+      "name": "Intermediate active-noise correlation time (beyond-perturbative regime)",
+      "value": "1.4",
+      "quote": "The left panel shows the effect of an intermediate active-noise correlation time, with τanμ/m = 1.4, τ = 0, and Dwn = 0."
+    },
+    {
+      "name": "Intermediate normalized time delay (beyond-perturbative regime)",
+      "value": "1.4",
+      "quote": "The right panel shows the effect of the time delay for τγ/μ = 1.4, with τanμ/m = 1.4 × 10−6 and Dwn = 0."
+    },
+    {
+      "name": "Driving frequency used in analytical and numerical studies",
+      "value": "0.01 Hz",
+      "quote": "The remaining parameters are fixed to Ω= 0.01 Hz, α = 2.3 kg s−2, γ = 0.2 kg s−2, β = 0.01 kg m−2 s−2, and m = 1 kg."
+    },
+    {
+      "name": "Periodic force amplitude used in numerical simulations",
+      "value": "0.01 N",
+      "quote": "The remaining parameters are Ω= 0.01 Hz, α = 2.3 kg s−2, γ = 0.2 kg s−2, β = 0.01 kg m−2 s−2, μ = 1.4 kg s−1, m = 1 kg, and F = 0.01 N."
+    }
+  ],
+  "sections": [
+    "INTRODUCTION",
+    "ACKNOWLEDGMENTS"
+  ],
+  "tables": 0,
+  "confidence": 0.89,
+  "checks": [
+    "title found in text"
+  ],
+  "needs_review": [
+    {
+      "field": "results[0] SPA resonance peak location (lower bound, normalized active-noise strength)",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[1] SPA resonance peak location (upper bound, normalized active-noise strength)",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    }
+  ],
+  "reviewed": false,
+  "audit": []
+}

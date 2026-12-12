@@ -1,0 +1,180 @@
+{
+  "title": "Machine learning of the prime distribution",
+  "authors": [
+    "Alexander Kolpakov",
+    "A. Alistair Rocke"
+  ],
+  "year": 2024,
+  "doi": "10.1371/journal.pone.0301240",
+  "journal": "PLoS ONE",
+  "sample_size": "For N = 24, there are 100770871 primes and 1506990345 composites out of 1607770216 numbers in total.",
+  "main_result": "All this is expected given our theoretical analysis, and our experiments corroborate the theoretical conclusion that \"machine learning\" primes turns out no better than guessing a random number.",
+  "results": [
+    {
+      "name": "Number of primes for N=18",
+      "value": "230000",
+      "quote": "For N = 18, there are 230000 primes and 2390144 composites out of 2620144 numbers in total."
+    },
+    {
+      "name": "Number of composites for N=18",
+      "value": "2390144",
+      "quote": "For N = 18, there are 230000 primes and 2390144 composites out of 2620144 numbers in total."
+    },
+    {
+      "name": "Total integers for N=18",
+      "value": "2620144",
+      "quote": "For N = 18, there are 230000 primes and 2390144 composites out of 2620144 numbers in total."
+    },
+    {
+      "name": "Number of primes for N=24",
+      "value": "100770871",
+      "quote": "For N = 24, there are 100770871 primes and 1506990345 composites out of 1607770216 numbers in total."
+    },
+    {
+      "name": "Number of composites for N=24",
+      "value": "1506990345",
+      "quote": "For N = 24, there are 100770871 primes and 1506990345 composites out of 1607770216 numbers in total."
+    },
+    {
+      "name": "Total integers for N=24",
+      "value": "1607770216",
+      "quote": "For N = 24, there are 100770871 primes and 1506990345 composites out of 1607770216 numbers in total."
+    },
+    {
+      "name": "D'Agostino-Pearson p-value for Erdos-Kac normality test (N=24-bit integers)",
+      "value": "0.0",
+      "quote": "In our case we obtained a p–value of 0.0."
+    },
+    {
+      "name": "D'Agostino-Pearson p-value for CLT normality test (2^16 binomial samples)",
+      "value": "*0.4657",
+      "quote": "the p–value associated to the D'Agostino–Pearson test equals *0.4657."
+    },
+    {
+      "name": "True positive rate from prior deep learning experiment (He 2017)",
+      "value": "* 10−3",
+      "quote": "Previous experiments on prime number inference using deep learning were done in [10], and showed a very low true positive rate (* 10−3)."
+    },
+    {
+      "name": "XGBoost confusion matrix: true positive rate Prime/Prime (N=18)",
+      "value": "0.029628",
+      "quote": null
+    },
+    {
+      "name": "XGBoost confusion matrix: true positive rate Prime/Prime (N=24)",
+      "value": "0.022326",
+      "quote": null
+    },
+    {
+      "name": "XGBoost confusion matrix: Composite/Composite rate (N=18)",
+      "value": "0.638886",
+      "quote": null
+    },
+    {
+      "name": "XGBoost confusion matrix: Composite/Prime false positive rate (N=18)",
+      "value": "0.273278",
+      "quote": null
+    },
+    {
+      "name": "XGBoost confusion matrix: Prime/Composite false negative rate (N=18)",
+      "value": "0.058209",
+      "quote": null
+    },
+    {
+      "name": "XGBoost confusion matrix: Composite/Composite rate (N=24)",
+      "value": "0.635707",
+      "quote": null
+    },
+    {
+      "name": "XGBoost confusion matrix: Composite/Prime false positive rate (N=24)",
+      "value": "0.300054",
+      "quote": null
+    },
+    {
+      "name": "XGBoost confusion matrix: Prime/Composite false negative rate (N=24)",
+      "value": "0.041912",
+      "quote": null
+    },
+    {
+      "name": "Semi-prime false negative rate (N=426 bits, Blake 2023)",
+      "value": "*0.25",
+      "quote": "More precisely, for N = 426 detecting semi–primes with N–bit factors has the number of false negatives on par with the number of true positives (both on the order of *0.25)."
+    },
+    {
+      "name": "Semi-prime true positive rate (N=426 bits, Blake 2023)",
+      "value": "*0.25",
+      "quote": "More precisely, for N = 426 detecting semi–primes with N–bit factors has the number of false negatives on par with the number of true positives (both on the order of *0.25)."
+    },
+    {
+      "name": "Semi-prime false positive rate (N=426 bits, Blake 2023)",
+      "value": "*0.05",
+      "quote": "It is worth mentioning that the number of false positives (*0.05) is relatively small."
+    }
+  ],
+  "sections": [
+    "Abstract",
+    "Introduction",
+    "Acknowledgments",
+    "References"
+  ],
+  "tables": 2,
+  "confidence": 0.3,
+  "checks": [
+    "title found in text",
+    "DOI well-formed and present in text"
+  ],
+  "needs_review": [
+    {
+      "field": "main_result",
+      "reason": "'All this is expected given our theoretical analysis, and our experiments corroborate the theoretical conclusion that \"machine learning\" primes turns out no better than guessing a random number.' not found in text",
+      "severity": "review"
+    },
+    {
+      "field": "results[7] D'Agostino-Pearson p-value for CLT normality test (2^16 binomial samples)",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[9] XGBoost confusion matrix: true positive rate Prime/Prime (N=18)",
+      "reason": "quote is not verbatim and value not found in the paper",
+      "severity": "critical"
+    },
+    {
+      "field": "results[10] XGBoost confusion matrix: true positive rate Prime/Prime (N=24)",
+      "reason": "quote is not verbatim and value not found in the paper",
+      "severity": "critical"
+    },
+    {
+      "field": "results[11] XGBoost confusion matrix: Composite/Composite rate (N=18)",
+      "reason": "quote is not verbatim and value not found in the paper",
+      "severity": "critical"
+    },
+    {
+      "field": "results[12] XGBoost confusion matrix: Composite/Prime false positive rate (N=18)",
+      "reason": "quote is not verbatim and value not found in the paper",
+      "severity": "critical"
+    },
+    {
+      "field": "results[13] XGBoost confusion matrix: Prime/Composite false negative rate (N=18)",
+      "reason": "quote is not verbatim and value not found in the paper",
+      "severity": "critical"
+    },
+    {
+      "field": "results[14] XGBoost confusion matrix: Composite/Composite rate (N=24)",
+      "reason": "quote is not verbatim and value not found in the paper",
+      "severity": "critical"
+    },
+    {
+      "field": "results[15] XGBoost confusion matrix: Composite/Prime false positive rate (N=24)",
+      "reason": "quote is not verbatim and value not found in the paper",
+      "severity": "critical"
+    },
+    {
+      "field": "results[16] XGBoost confusion matrix: Prime/Composite false negative rate (N=24)",
+      "reason": "quote is not verbatim and value not found in the paper",
+      "severity": "critical"
+    }
+  ],
+  "reviewed": false,
+  "audit": []
+}

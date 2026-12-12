@@ -1,0 +1,269 @@
+{
+  "title": "Auditing LLM Alpha-Factor Mining: Metric Provenance and Full-Cohort Reanalysis",
+  "authors": [
+    "Yufeng He"
+  ],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": "We separately evaluate a frozen list of 1,047 unique expressions selected from 3,114 preserved input rows using the stated IS screen.",
+  "main_result": "These artifacts cannot identify an architecture advantage.",
+  "results": [
+    {
+      "name": "Pipeline keep decisions",
+      "value": "67",
+      "quote": "Three historical runs report 67, 20, and 11 keep decisions, but the comparison mixes metric populations: a mean over kept candidates is compared with a mean of per-round maxima, and successful evaluations with all returned outcomes."
+    },
+    {
+      "name": "Swarm A keep decisions",
+      "value": "20",
+      "quote": "Three historical runs report 67, 20, and 11 keep decisions, but the comparison mixes metric populations: a mean over kept candidates is compared with a mean of per-round maxima, and successful evaluations with all returned outcomes."
+    },
+    {
+      "name": "Swarm B keep decisions",
+      "value": "11",
+      "quote": "Three historical runs report 67, 20, and 11 keep decisions, but the comparison mixes metric populations: a mean over kept candidates is compared with a mean of per-round maxima, and successful evaluations with all returned outcomes."
+    },
+    {
+      "name": "Pipeline tested candidates",
+      "value": "289",
+      "quote": "Pipeline tested candidates\t289\t–\t–"
+    },
+    {
+      "name": "Pipeline successful outcomes",
+      "value": "234",
+      "quote": "234 is the pipeline's reported successful-outcome count, but 816 is the swarm's returned-outcome count, including possible failures and additional sign-flip evaluations."
+    },
+    {
+      "name": "Swarm A generated proposals",
+      "value": "887",
+      "quote": "Swarm generated proposals\t–\t887\t876"
+    },
+    {
+      "name": "Swarm B generated proposals",
+      "value": "876",
+      "quote": "Swarm generated proposals\t–\t887\t876"
+    },
+    {
+      "name": "Swarm A returned outcomes",
+      "value": "816",
+      "quote": "234 is the pipeline's reported successful-outcome count, but 816 is the swarm's returned-outcome count, including possible failures and additional sign-flip evaluations."
+    },
+    {
+      "name": "Swarm B returned outcomes",
+      "value": "461",
+      "quote": "Swarm returned outcomes\t–\t816\t461"
+    },
+    {
+      "name": "Pipeline mean Sharpe (kept candidates)",
+      "value": "2.227",
+      "quote": "Three-decimal report entries reproduce averages of approximately 2.227 over 67 kept rows and 2.433 over 20 round maxima, matching the earlier rounded 2.23 versus 2.43 display."
+    },
+    {
+      "name": "Swarm A mean Sharpe (per-round maxima)",
+      "value": "2.433",
+      "quote": "Three-decimal report entries reproduce averages of approximately 2.227 over 67 kept rows and 2.433 over 20 round maxima, matching the earlier rounded 2.23 versus 2.43 display."
+    },
+    {
+      "name": "Pipeline kept-candidate maximum Sharpe",
+      "value": "2.449",
+      "quote": "the pipeline's kept-candidate maximum is 2.449, whereas its evaluated round summaries reach 3.171; the swarm's 4.206 is an evaluated round maximum and need not be kept."
+    },
+    {
+      "name": "Pipeline evaluated round maximum Sharpe",
+      "value": "3.171",
+      "quote": "the pipeline's kept-candidate maximum is 2.449, whereas its evaluated round summaries reach 3.171; the swarm's 4.206 is an evaluated round maximum and need not be kept."
+    },
+    {
+      "name": "Swarm evaluated round maximum Sharpe",
+      "value": "4.206",
+      "quote": "the pipeline's kept-candidate maximum is 2.449, whereas its evaluated round summaries reach 3.171; the swarm's 4.206 is an evaluated round maximum and need not be kept."
+    },
+    {
+      "name": "Checkpoint expressions",
+      "value": "2,016",
+      "quote": "The checkpoint contains 2,016 unique expressions, including 368 with negative OOS Sharpe."
+    },
+    {
+      "name": "Checkpoint expressions with negative OOS Sharpe",
+      "value": "368",
+      "quote": "The checkpoint contains 2,016 unique expressions, including 368 with negative OOS Sharpe."
+    },
+    {
+      "name": "Retained catalog expressions",
+      "value": "1,837",
+      "quote": "The original analysis described 1,837 records as an OOS validation set."
+    },
+    {
+      "name": "Catalog rows passing stated IS rule",
+      "value": "1,037",
+      "quote": "only 1,037 rows in that file satisfy the manuscript's stated IS rule (Sharpe ≥2, Fitness ≥0, Turnover ≤500)."
+    },
+    {
+      "name": "Catalog-only expressions (all positive OOS)",
+      "value": "189",
+      "quote": "all 189 expressions found only in the retained catalog are positive OOS; and the 1,648 common expressions have no sign disagreement."
+    },
+    {
+      "name": "Common expressions (checkpoint and catalog, no sign disagreement)",
+      "value": "1,648",
+      "quote": "all 189 expressions found only in the retained catalog are positive OOS; and the 1,648 common expressions have no sign disagreement."
+    },
+    {
+      "name": "Scorable signed rank-IC records",
+      "value": "923",
+      "quote": "A versioned public-operator correction yields 923 scorable records, 99 with insufficient valid dates, and 25 unsupported, without modifying the other 990 prior diagnostics."
+    },
+    {
+      "name": "Records with insufficient valid dates",
+      "value": "99",
+      "quote": "A versioned public-operator correction yields 923 scorable records, 99 with insufficient valid dates, and 25 unsupported, without modifying the other 990 prior diagnostics."
+    },
+    {
+      "name": "Unsupported operator or variable records",
+      "value": "25",
+      "quote": "A versioned public-operator correction yields 923 scorable records, 99 with insufficient valid dates, and 25 unsupported, without modifying the other 990 prior diagnostics."
+    },
+    {
+      "name": "Unchanged prior diagnostics",
+      "value": "990",
+      "quote": "A versioned public-operator correction yields 923 scorable records, 99 with insufficient valid dates, and 25 unsupported, without modifying the other 990 prior diagnostics."
+    },
+    {
+      "name": "Expressions with positive mean rank-IC (of 923 scorable)",
+      "value": "671",
+      "quote": "Among scorable records, 671 have positive and 252 negative signed mean rank-IC."
+    },
+    {
+      "name": "Expressions with negative mean rank-IC (of 923 scorable)",
+      "value": "252",
+      "quote": "Among scorable records, 671 have positive and 252 negative signed mean rank-IC."
+    },
+    {
+      "name": "Median mean rank-IC (of 923 scorable)",
+      "value": "0.0148",
+      "quote": "Median mean rank-IC (of 923)\t0.0148"
+    },
+    {
+      "name": "V1 implementation numerical errors",
+      "value": "57",
+      "quote": "The frozen public implementation initially produces 57 numerical errors: its conditional operator attempts to interpret a panel as one Boolean when the true branch is scalar."
+    },
+    {
+      "name": "Corrected records becoming scorable",
+      "value": "56",
+      "quote": "56 corrected records become scorable and one remains insufficiently observed."
+    },
+    {
+      "name": "Non-scorable records retained in full cohort",
+      "value": "124",
+      "quote": "retains all 1,047 IDs, including 124 non-scorable records, without treating positive associations as profitability or architecture effects."
+    },
+    {
+      "name": "Scorable expressions with all label-available target dates",
+      "value": "835",
+      "quote": "Of the 923 scorable expressions, 835 have all 480 label-available target dates; the other 88 have varying coverage, which further limits cross-factor comparisons."
+    },
+    {
+      "name": "Scorable expressions with varying date coverage",
+      "value": "88",
+      "quote": "Of the 923 scorable expressions, 835 have all 480 label-available target dates; the other 88 have varying coverage, which further limits cross-factor comparisons."
+    },
+    {
+      "name": "Label-available target dates",
+      "value": "480",
+      "quote": "Of the 923 scorable expressions, 835 have all 480 label-available target dates; the other 88 have varying coverage, which further limits cross-factor comparisons."
+    },
+    {
+      "name": "Reference signal: Nominal close level mean signed rank-IC",
+      "value": "−0.0218",
+      "quote": "Nominal close level\t−0.0218"
+    },
+    {
+      "name": "Reference signal: Share volume mean signed rank-IC",
+      "value": "0.0234",
+      "quote": "Share volume\t0.0234"
+    },
+    {
+      "name": "Reference signal: Nominal traded amount mean signed rank-IC",
+      "value": "0.0021",
+      "quote": "Nominal traded amount\t0.0021"
+    },
+    {
+      "name": "Reference signal: One-day nominal reversal mean signed rank-IC",
+      "value": "−0.0007",
+      "quote": "One-day nominal reversal\t−0.0007"
+    },
+    {
+      "name": "Reference signal: Five-day nominal reversal mean signed rank-IC",
+      "value": "−0.0155",
+      "quote": "Five-day nominal reversal\t−0.0155"
+    },
+    {
+      "name": "Reference signal: Twenty-day nominal change mean signed rank-IC",
+      "value": "0.0229",
+      "quote": "Twenty-day nominal change\t0.0229"
+    }
+  ],
+  "sections": [
+    "Abstract",
+    "Introduction",
+    "Related Work",
+    "Conclusion",
+    "References"
+  ],
+  "tables": 4,
+  "confidence": 0.68,
+  "checks": [
+    "title found in text"
+  ],
+  "needs_review": [
+    {
+      "field": "results[4] Pipeline successful outcomes",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[7] Swarm A returned outcomes",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[11] Pipeline kept-candidate maximum Sharpe",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[12] Pipeline evaluated round maximum Sharpe",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[13] Swarm evaluated round maximum Sharpe",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[17] Catalog rows passing stated IS rule",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[30] Scorable expressions with all label-available target dates",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[31] Scorable expressions with varying date coverage",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[32] Label-available target dates",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    }
+  ],
+  "reviewed": false,
+  "audit": []
+}

@@ -1,0 +1,400 @@
+{
+  "title": "Estimating fine age structure and time trends in human contact patterns from coarse contact data: The Bayesian rate consistency model",
+  "authors": [
+    "Shozen Dan",
+    "Yu Chen",
+    "Yining Chen",
+    "Melodie Monod",
+    "Veronika K. Jaeger",
+    "Samir Bhatt",
+    "André Karch",
+    "Oliver Ratmann"
+  ],
+  "year": 2023,
+  "doi": "10.1371/journal.pcbi.1011191",
+  "journal": "PLoS Computational Biology",
+  "sample_size": "there were 1549, 1345, 1076, 1881, and 1603 participants for waves 1 to 5",
+  "main_result": "We estimate the fine age structure in social contacts during the early stages of the pandemic and demonstrate that social contact intensities rebounded in an age-structured, non-homogeneous manner.",
+  "results": [
+    {
+      "name": "POLYMOD Germany participants",
+      "value": "1,292",
+      "quote": "Fig 4 shows the outcomes of this test on data from 1,292 participants who reported 31,670 contacts in Germany as part of the POLYMOD study [1]."
+    },
+    {
+      "name": "POLYMOD Germany contacts",
+      "value": "31,670",
+      "quote": "Fig 4 shows the outcomes of this test on data from 1,292 participants who reported 31,670 contacts in Germany as part of the POLYMOD study [1]."
+    },
+    {
+      "name": "POLYMOD mean absolute difference (coarse vs fine age)",
+      "value": "0.145",
+      "quote": "the mean absolute difference across each age-age gender-gender group was 0.145 in the context of a mean contact intensity of 0.120 in each age-age gender-gender group."
+    },
+    {
+      "name": "POLYMOD mean contact intensity",
+      "value": "0.120",
+      "quote": "the mean absolute difference across each age-age gender-gender group was 0.145 in the context of a mean contact intensity of 0.120 in each age-age gender-gender group."
+    },
+    {
+      "name": "Manicaland Zimbabwe participants",
+      "value": "1,122",
+      "quote": "We repeated this test on data from 1,122 participants from the Manicaland HIV/STD Prevention Study [31], a general population cohort study carried out since 1998 in Manicaland, the easternmost province of Zimbabwe."
+    },
+    {
+      "name": "Manicaland Zimbabwe contacts with exact age",
+      "value": "24,480",
+      "quote": "the exact age was reported for 24,480 contacts."
+    },
+    {
+      "name": "Zimbabwe mean absolute difference (coarse vs fine age)",
+      "value": "0.179",
+      "quote": "the mean absolute difference across each age-age gender-gender group was 0.179 in the context of a mean contact intensity of 0.125 in each age-age gender-gender group."
+    },
+    {
+      "name": "Zimbabwe mean contact intensity",
+      "value": "0.125",
+      "quote": "the mean absolute difference across each age-age gender-gender group was 0.179 in the context of a mean contact intensity of 0.125 in each age-age gender-gender group."
+    },
+    {
+      "name": "COVIMOD wave 1 participants",
+      "value": "1549",
+      "quote": "there were 1549, 1345, 1076, 1881, and 1603 participants for waves 1 to 5."
+    },
+    {
+      "name": "COVIMOD wave 2 participants",
+      "value": "1345",
+      "quote": "there were 1549, 1345, 1076, 1881, and 1603 participants for waves 1 to 5."
+    },
+    {
+      "name": "COVIMOD wave 3 participants",
+      "value": "1076",
+      "quote": "there were 1549, 1345, 1076, 1881, and 1603 participants for waves 1 to 5."
+    },
+    {
+      "name": "COVIMOD wave 4 participants",
+      "value": "1881",
+      "quote": "there were 1549, 1345, 1076, 1881, and 1603 participants for waves 1 to 5."
+    },
+    {
+      "name": "COVIMOD wave 5 participants",
+      "value": "1603",
+      "quote": "there were 1549, 1345, 1076, 1881, and 1603 participants for waves 1 to 5."
+    },
+    {
+      "name": "COVIMOD wave 1 total contacts",
+      "value": "3244",
+      "quote": "We observed 3244, 4852, 6344, 13471, and 8353 total contacts for each wave."
+    },
+    {
+      "name": "COVIMOD wave 2 total contacts",
+      "value": "4852",
+      "quote": "We observed 3244, 4852, 6344, 13471, and 8353 total contacts for each wave."
+    },
+    {
+      "name": "COVIMOD wave 3 total contacts",
+      "value": "6344",
+      "quote": "We observed 3244, 4852, 6344, 13471, and 8353 total contacts for each wave."
+    },
+    {
+      "name": "COVIMOD wave 4 total contacts",
+      "value": "13471",
+      "quote": "We observed 3244, 4852, 6344, 13471, and 8353 total contacts for each wave."
+    },
+    {
+      "name": "COVIMOD wave 5 total contacts",
+      "value": "8353",
+      "quote": "We observed 3244, 4852, 6344, 13471, and 8353 total contacts for each wave."
+    },
+    {
+      "name": "COVIMOD wave 2 new participant proportion",
+      "value": "6.8%",
+      "quote": "Most participants in waves 2 and 3 had participated in wave 1, with only 6.8% and 16% of participants being new to the survey."
+    },
+    {
+      "name": "COVIMOD wave 3 new participant proportion",
+      "value": "16%",
+      "quote": "Most participants in waves 2 and 3 had participated in wave 1, with only 6.8% and 16% of participants being new to the survey."
+    },
+    {
+      "name": "COVIMOD wave 4 initial participants remaining",
+      "value": "35.1%",
+      "quote": "The proportion dropped sharply in wave 4, where only 35.1% of initial participants remained."
+    },
+    {
+      "name": "COVIMOD wave 4 first-time participants",
+      "value": "57.7%",
+      "quote": "Hence the majority (57.7%) of wave 4 participants were first-time participants."
+    },
+    {
+      "name": "COVIMOD wave 5 second-time participants",
+      "value": "45%",
+      "quote": "individuals who participated for the second, third, and fifth time took up approximately 45%, 10.7%, 9.6%, and 34.6% of the sample."
+    },
+    {
+      "name": "COVIMOD wave 5 third-time participants",
+      "value": "10.7%",
+      "quote": "individuals who participated for the second, third, and fifth time took up approximately 45%, 10.7%, 9.6%, and 34.6% of the sample."
+    },
+    {
+      "name": "COVIMOD wave 5 fourth-time participants",
+      "value": "9.6%",
+      "quote": "individuals who participated for the second, third, and fifth time took up approximately 45%, 10.7%, 9.6%, and 34.6% of the sample."
+    },
+    {
+      "name": "COVIMOD wave 5 fifth-time participants",
+      "value": "34.6%",
+      "quote": "individuals who participated for the second, third, and fifth time took up approximately 45%, 10.7%, 9.6%, and 34.6% of the sample."
+    },
+    {
+      "name": "Participants excluded for missing age or gender",
+      "value": "20",
+      "quote": "In this study, we excluded reports from 20 participants (0.3% of the total) who did not report their own age or gender, as these data are essential for our modelling framework."
+    },
+    {
+      "name": "Percentage of participants excluded",
+      "value": "0.3%",
+      "quote": "In this study, we excluded reports from 20 participants (0.3% of the total) who did not report their own age or gender, as these data are essential for our modelling framework."
+    },
+    {
+      "name": "Aggregate contact truncation threshold (percentile)",
+      "value": "60",
+      "quote": "we truncated these at 60 (90th percentile) to remove the effects of extreme outliers."
+    },
+    {
+      "name": "Stan parallel chains",
+      "value": "8",
+      "quote": "Eight chains were run in parallel for 500 warmup iterations and 1000 iterations thereafter."
+    },
+    {
+      "name": "Stan warmup iterations",
+      "value": "500",
+      "quote": "Eight chains were run in parallel for 500 warmup iterations and 1000 iterations thereafter."
+    },
+    {
+      "name": "Stan sampling iterations per chain",
+      "value": "1000",
+      "quote": "Eight chains were run in parallel for 500 warmup iterations and 1000 iterations thereafter."
+    },
+    {
+      "name": "NUTS divergences as fraction of samples",
+      "value": "0.005%",
+      "quote": "We typically observed a small number of divergences in the NUTS algorithm, but these accounted for less than 0.005% of samples and were considered to be of no concern."
+    },
+    {
+      "name": "Minimum effective sample size",
+      "value": "1892",
+      "quote": "The smallest effective sample size was 1892, and the R̂ convergence diagnostics were below 1.01, indicating that the Markov chains converged and mixed well [28, 29]."
+    },
+    {
+      "name": "Maximum R-hat convergence diagnostic",
+      "value": "1.01",
+      "quote": "The smallest effective sample size was 1892, and the R̂ convergence diagnostics were below 1.01, indicating that the Markov chains converged and mixed well [28, 29]."
+    },
+    {
+      "name": "HSGP runtime reduction vs full-rank 2DGP",
+      "value": "15-fold",
+      "quote": "Using HSGPs, we reduced median runtimes by more than 15-fold while maintaining an accuracy close to that of full-rank 2DGP models."
+    },
+    {
+      "name": "Pre-COVID 2DGP age-age MAE (N=2000)",
+      "value": "8.27 × 10−2",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "Pre-COVID HSGP age-age MAE (N=2000)",
+      "value": "8.39 × 10−2",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "Pre-COVID 2DGP difference-in-age MAE (N=2000)",
+      "value": "5.19 × 10−2",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "Pre-COVID HSGP difference-in-age MAE (N=2000)",
+      "value": "5.12 × 10−2",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "In-COVID 2DGP age-age MAE (N=2000)",
+      "value": "4.47 × 10−2",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "In-COVID HSGP age-age MAE (N=2000)",
+      "value": "4.52 × 10−2",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "In-COVID 2DGP difference-in-age MAE (N=2000)",
+      "value": "3.24 × 10−2",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "In-COVID HSGP difference-in-age MAE (N=2000)",
+      "value": "3.17 × 10−2",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "Pre-COVID 2DGP age-age median runtime (N=2000)",
+      "value": "0.6 hours",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "Pre-COVID 2DGP difference-in-age median runtime (N=2000)",
+      "value": "15.4 hours",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "Pre-COVID HSGP difference-in-age median runtime (N=2000)",
+      "value": "1.0 hours",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "In-COVID 2DGP difference-in-age median runtime (N=2000)",
+      "value": "9.8 hours",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "Pre-COVID 2DGP age-age PPC (N=2000)",
+      "value": "99.9%",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "Pre-COVID 2DGP difference-in-age PPC (N=2000)",
+      "value": "98.4%",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "Pre-COVID HSGP difference-in-age PPC (N=2000)",
+      "value": "98.7%",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "In-COVID HSGP difference-in-age PPC (N=2000)",
+      "value": "98.8%",
+      "quote": "Table 1. Comparison of performance on simulated data for different scenarios, models, sample sizes, and parameterisations."
+    },
+    {
+      "name": "Participants above age 84 excluded",
+      "value": "25",
+      "quote": "After excluding participants who prefer not to provide age or gender information and 25 participants above the age of 84, there were 1549, 1345, 1076, 1881, and 1603 participants for waves 1 to 5."
+    }
+  ],
+  "sections": [
+    "Abstract",
+    "Introduction",
+    "Methods",
+    "Results",
+    "Discussion",
+    "Conclusion",
+    "Acknowledgments",
+    "References"
+  ],
+  "tables": 1,
+  "confidence": 0.3,
+  "checks": [
+    "title found in text",
+    "DOI well-formed and present in text"
+  ],
+  "needs_review": [
+    {
+      "field": "results[29] Stan parallel chains",
+      "reason": "value '8' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[33] Minimum effective sample size",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[34] Maximum R-hat convergence diagnostic",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[36] Pre-COVID 2DGP age-age MAE (N=2000)",
+      "reason": "value '8.27 × 10−2' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[37] Pre-COVID HSGP age-age MAE (N=2000)",
+      "reason": "value '8.39 × 10−2' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[38] Pre-COVID 2DGP difference-in-age MAE (N=2000)",
+      "reason": "value '5.19 × 10−2' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[39] Pre-COVID HSGP difference-in-age MAE (N=2000)",
+      "reason": "value '5.12 × 10−2' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[40] In-COVID 2DGP age-age MAE (N=2000)",
+      "reason": "value '4.47 × 10−2' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[41] In-COVID HSGP age-age MAE (N=2000)",
+      "reason": "value '4.52 × 10−2' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[42] In-COVID 2DGP difference-in-age MAE (N=2000)",
+      "reason": "value '3.24 × 10−2' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[43] In-COVID HSGP difference-in-age MAE (N=2000)",
+      "reason": "value '3.17 × 10−2' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[44] Pre-COVID 2DGP age-age median runtime (N=2000)",
+      "reason": "value '0.6 hours' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[45] Pre-COVID 2DGP difference-in-age median runtime (N=2000)",
+      "reason": "value '15.4 hours' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[46] Pre-COVID HSGP difference-in-age median runtime (N=2000)",
+      "reason": "value '1.0 hours' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[47] In-COVID 2DGP difference-in-age median runtime (N=2000)",
+      "reason": "value '9.8 hours' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[48] Pre-COVID 2DGP age-age PPC (N=2000)",
+      "reason": "value '99.9%' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[49] Pre-COVID 2DGP difference-in-age PPC (N=2000)",
+      "reason": "value '98.4%' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[50] Pre-COVID HSGP difference-in-age PPC (N=2000)",
+      "reason": "value '98.7%' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[51] In-COVID HSGP difference-in-age PPC (N=2000)",
+      "reason": "value '98.8%' not in its own quote",
+      "severity": "critical"
+    }
+  ],
+  "reviewed": false,
+  "audit": []
+}

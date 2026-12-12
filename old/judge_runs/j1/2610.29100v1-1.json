@@ -1,0 +1,4 @@
+{
+  "reasoning": "The claim has two parts: (1) η(Dq) + η(Tp) is an interval exactly when p ≤ q, and (2) in that case the interval is [ζ⋆({q}∞) + 1, ∞). \n\nPart (1): Theorem 1.1 states 'For integers 2 ≤ p ≤ q, η(Dq) + η(Tp) = [ζ⋆({q}∞) + 1, +∞)', and Theorem 1.2 states 'For integers p, q ≥ 2 with p ≥ q + 1, the set η(Dq) + η(Tp) is not an interval.' The paper then concludes: 'Thus η(Dq) + η(Tp) is an interval if and only if p ≤ q.' This directly supports the 'exactly when p ≤ q' statement in the claim.\n\nPart (2): Theorem 1.1 gives the interval as [ζ⋆({q}∞) + 1, +∞), which matches the claim's [ζ⋆({q}∞) + 1, ∞).\n\nThe claim is also essentially verbatim from the Abstract: 'We prove that η(Dq) + η(Tp) is an interval exactly when p ≤ q; in that case it is [ζ⋆({q}∞) + 1, ∞).' Every statement in the claim is directly supported by the paper.",
+  "verdict": "PASS"
+}

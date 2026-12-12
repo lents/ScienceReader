@@ -1,0 +1,150 @@
+{
+  "title": "Machine learning of the prime distribution",
+  "authors": [
+    "Alexander Kolpakov",
+    "A. Alistair Rocke"
+  ],
+  "year": 2024,
+  "doi": "10.1371/journal.pone.0301240",
+  "journal": "PLOS ONE",
+  "sample_size": "For N = 24, there are 100770871 primes and 1506990345 composites out of 1607770216 numbers in total.",
+  "main_result": "our experiments corroborate the theoretical conclusion that \"machine learning\" primes turns out no better than guessing a random number.",
+  "results": [
+    {
+      "name": "D'Agostino–Pearson p-value for N=24 bit integers (Erdős–Kac normality test)",
+      "value": "0.0",
+      "quote": "In our case we obtained a p–value of 0.0."
+    },
+    {
+      "name": "D'Agostino–Pearson p-value for 2^16 binomial samples (CLT check)",
+      "value": "*0.4657",
+      "quote": "In this case, the p–value associated to the D'Agostino–Pearson test equals *0.4657."
+    },
+    {
+      "name": "True positive rate of prior deep learning model (He 2017)",
+      "value": "* 10−3",
+      "quote": "Previous experiments on prime number inference using deep learning were done in [10], and showed a very low true positive rate (* 10−3)."
+    },
+    {
+      "name": "Number of primes in N=18 experiment",
+      "value": "230000",
+      "quote": "For N = 18, there are 230000 primes and 2390144 composites out of 2620144 numbers in total."
+    },
+    {
+      "name": "Number of composites in N=18 experiment",
+      "value": "2390144",
+      "quote": "For N = 18, there are 230000 primes and 2390144 composites out of 2620144 numbers in total."
+    },
+    {
+      "name": "Total numbers in N=18 experiment",
+      "value": "2620144",
+      "quote": "For N = 18, there are 230000 primes and 2390144 composites out of 2620144 numbers in total."
+    },
+    {
+      "name": "XGBoost true negative rate (composite/composite) for N=18",
+      "value": "0:638886",
+      "quote": "Composite 0:638886 0:273278"
+    },
+    {
+      "name": "XGBoost false positive rate (composite/prime) for N=18",
+      "value": "0:273278",
+      "quote": "Composite 0:638886 0:273278"
+    },
+    {
+      "name": "XGBoost false negative rate (prime/composite) for N=18",
+      "value": "0:058209",
+      "quote": "Prime 0:058209 0:029628"
+    },
+    {
+      "name": "XGBoost true positive rate (prime/prime) for N=18",
+      "value": "0:029628",
+      "quote": "Prime 0:058209 0:029628"
+    },
+    {
+      "name": "Number of primes in N=24 experiment",
+      "value": "100770871",
+      "quote": "For N = 24, there are 100770871 primes and 1506990345 composites out of 1607770216 numbers in total."
+    },
+    {
+      "name": "Number of composites in N=24 experiment",
+      "value": "1506990345",
+      "quote": "For N = 24, there are 100770871 primes and 1506990345 composites out of 1607770216 numbers in total."
+    },
+    {
+      "name": "Total numbers in N=24 experiment",
+      "value": "1607770216",
+      "quote": "For N = 24, there are 100770871 primes and 1506990345 composites out of 1607770216 numbers in total."
+    },
+    {
+      "name": "XGBoost true negative rate (composite/composite) for N=24",
+      "value": "0:635707",
+      "quote": "Composite 0:635707 0:300054"
+    },
+    {
+      "name": "XGBoost false positive rate (composite/prime) for N=24",
+      "value": "0:300054",
+      "quote": "Composite 0:635707 0:300054"
+    },
+    {
+      "name": "XGBoost false negative rate (prime/composite) for N=24",
+      "value": "0:041912",
+      "quote": "Prime 0:041912 0:022326"
+    },
+    {
+      "name": "XGBoost true positive rate (prime/prime) for N=24",
+      "value": "0:022326",
+      "quote": "Prime 0:041912 0:022326"
+    },
+    {
+      "name": "Train split ratio",
+      "value": "80%",
+      "quote": "In both cases we used Bayesian hyper–parameter optimization with HyperOpt, and 80% / 20% train/test split."
+    },
+    {
+      "name": "Test split ratio",
+      "value": "20%",
+      "quote": "In both cases we used Bayesian hyper–parameter optimization with HyperOpt, and 80% / 20% train/test split."
+    },
+    {
+      "name": "Minimum N for Erdős–Kac normal distribution to emerge",
+      "value": "2240",
+      "quote": "In order to observe the normal order in the Erdős–Kac law, one would need Z to reach about 2240, not 224, instead [7]."
+    },
+    {
+      "name": "Semi-prime true positive rate for N=426 (cited work [11])",
+      "value": "*0.25",
+      "quote": "for N = 426 detecting semi–primes with N–bit factors has the number of false negatives on par with the number of true positives (both on the order of *0.25)."
+    },
+    {
+      "name": "Semi-prime false positive rate for N=426 (cited work [11])",
+      "value": "*0.05",
+      "quote": "It is worth mentioning that the number of false positives (*0.05) is relatively small."
+    }
+  ],
+  "sections": [
+    "Abstract",
+    "Introduction",
+    "Acknowledgments",
+    "References"
+  ],
+  "tables": 2,
+  "confidence": 0.82,
+  "checks": [
+    "title found in text",
+    "DOI well-formed and present in text"
+  ],
+  "needs_review": [
+    {
+      "field": "main_result",
+      "reason": "'our experiments corroborate the theoretical conclusion that \"machine learning\" primes turns out no better than guessing a random number.' not found in text",
+      "severity": "review"
+    },
+    {
+      "field": "results[1] D'Agostino–Pearson p-value for 2^16 binomial samples (CLT check)",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    }
+  ],
+  "reviewed": false,
+  "audit": []
+}

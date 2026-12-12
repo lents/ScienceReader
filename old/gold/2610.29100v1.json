@@ -1,0 +1,17 @@
+{
+  "done": true,
+  "split": "dev",
+  "title": "MIXED SUMS OF INFINITE MULTIPLE ZETA-STAR VALUES WITH RESTRICTED INDICES",
+  "authors": ["JIANGTAO LI", "SIYU YANG"],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": null,
+  "results": [
+    { "value": "2", "what": "A2, upper endpoint of conv(T2) and lower endpoint of D2" },
+    { "value": "3", "what": "minimum of D2 + T2" },
+    { "value": "3", "what": "lower bound on bR used in compact truncation criterion (Theorem 1.3 proof)" }
+  ],
+  "also_ok": [],
+  "notes": ""
+}

@@ -1,0 +1,28 @@
+{
+  "done": true,
+  "split": "dev",
+  "title": "UltraViT: Latency-Optimized On-device Vision Encoder for Large Vision-Language Models",
+  "authors": ["Ioannis Maniadis Metaxas" ,"Adrian Bulat","Anestis Zaganidis",
+"Yassine Ouali",
+"Alberto Baldrati",
+"Hyeonuk Kim",
+"Georgios Tzimiropoulos"],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": "150M",
+  "results": [
+    { "value": "1.7", "what": "speedup" },
+    { "value": "19.1", "what": "speed improvement factor (x) of UltraViT over SigLIP-400M at inference" },
+    { "value": "16.0", "what": "token reduction factor (x) achieved by UltraVLM" },
+    { "value": "6.0", "what": "TextVQA gain (%) over FastVLM (retrained)" },
+    { "value": "5.1", "what": "DocVQA gain (%) over FastVLM (retrained)" },
+    { "value": "6.2", "what": "ChartQA gain (%) over FastVLM (retrained)" },
+    { "value": "4.1", "what": "total training samples seen by UltraViT (billions)" },
+    { "value": "235", "what": "unique images processed by UltraViT (millions)" },
+    { "value": "4.1", "what": "DocVQA gain (%) over original FastVLM (trained on more data)" },
+    { "value": "2.9", "what": "TextVQA gain (%) over original FastVLM (trained on more data)" }
+  ],
+  "also_ok": [],
+  "notes": ""
+}

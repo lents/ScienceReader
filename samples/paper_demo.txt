@@ -1,0 +1,22 @@
+Effect of Spaced Retrieval Practice on Vocabulary Retention in Adult Learners
+Anna Kowalski, Dmitri Volkov, Mei Tanaka
+2024
+DOI: 10.1234/jedpsy.2024.0416
+
+Abstract
+We tested whether spaced retrieval practice improves vocabulary retention in adult second-language learners. In a randomized trial with 248 participants, the spaced group retained 71.4% of words after four weeks versus 58.9% in the massed group (p = 0.016). The effect was robust across proficiency levels.
+
+1. Introduction
+Spaced practice is among the most replicated findings in learning science, yet evidence in adult second-language settings remains limited.
+
+2. Methods
+We recruited 248 adult learners (mean age 31.2 years) and randomly assigned them to a spaced or massed schedule. Retention was tested after four weeks.
+
+3. Results
+The spaced group retained 71.4% of words after four weeks, compared with 58.9% in the massed group. The difference was statistically significant (p = 0.016). The effect size was d = 0.42.
+
+4. Discussion
+Spaced retrieval gave a moderate benefit. Limitations include a single language pair and self-selected volunteers.
+
+References
+[1] Cepeda et al. (2006). Distributed practice in verbal recall tasks.

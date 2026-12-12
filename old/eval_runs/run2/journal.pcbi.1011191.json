@@ -1,0 +1,200 @@
+{
+  "title": "Estimating fine age structure and time trends in human contact patterns from coarse contact data: The Bayesian rate consistency model",
+  "authors": [
+    "Shozen Dan",
+    "Yu Chen",
+    "Yining Chen",
+    "Melodie Monod",
+    "Veronika K. Jaeger",
+    "Samir Bhatt",
+    "André Karch",
+    "Oliver Ratmann"
+  ],
+  "year": 2023,
+  "doi": "10.1371/journal.pcbi.1011191",
+  "journal": "PLoS Computational Biology",
+  "sample_size": "After excluding participants who prefer not to provide age or gender information and 25 participants above the age of 84, there were 1549, 1345, 1076, 1881, and 1603 participants for waves 1 to 5.",
+  "main_result": "We estimate the fine age structure in social contacts during the early stages of the pandemic and demonstrate that social contact intensities rebounded in an age-structured, non-homogeneous manner.",
+  "results": [
+    {
+      "name": "Wave 1 participants",
+      "value": "1549",
+      "quote": "After excluding participants who prefer not to provide age or gender information and 25 participants above the age of 84, there were 1549, 1345, 1076, 1881, and 1603 participants for waves 1 to 5."
+    },
+    {
+      "name": "Wave 2 participants",
+      "value": "1345",
+      "quote": "After excluding participants who prefer not to provide age or gender information and 25 participants above the age of 84, there were 1549, 1345, 1076, 1881, and 1603 participants for waves 1 to 5."
+    },
+    {
+      "name": "Wave 3 participants",
+      "value": "1076",
+      "quote": "After excluding participants who prefer not to provide age or gender information and 25 participants above the age of 84, there were 1549, 1345, 1076, 1881, and 1603 participants for waves 1 to 5."
+    },
+    {
+      "name": "Wave 4 participants",
+      "value": "1881",
+      "quote": "After excluding participants who prefer not to provide age or gender information and 25 participants above the age of 84, there were 1549, 1345, 1076, 1881, and 1603 participants for waves 1 to 5."
+    },
+    {
+      "name": "Wave 5 participants",
+      "value": "1603",
+      "quote": "After excluding participants who prefer not to provide age or gender information and 25 participants above the age of 84, there were 1549, 1345, 1076, 1881, and 1603 participants for waves 1 to 5."
+    },
+    {
+      "name": "Wave 1 total contacts",
+      "value": "3244",
+      "quote": "We observed 3244, 4852, 6344, 13471, and 8353 total contacts for each wave."
+    },
+    {
+      "name": "Wave 2 total contacts",
+      "value": "4852",
+      "quote": "We observed 3244, 4852, 6344, 13471, and 8353 total contacts for each wave."
+    },
+    {
+      "name": "Wave 3 total contacts",
+      "value": "6344",
+      "quote": "We observed 3244, 4852, 6344, 13471, and 8353 total contacts for each wave."
+    },
+    {
+      "name": "Wave 4 total contacts",
+      "value": "13471",
+      "quote": "We observed 3244, 4852, 6344, 13471, and 8353 total contacts for each wave."
+    },
+    {
+      "name": "Wave 5 total contacts",
+      "value": "8353",
+      "quote": "We observed 3244, 4852, 6344, 13471, and 8353 total contacts for each wave."
+    },
+    {
+      "name": "POLYMOD participants (Germany)",
+      "value": "1,292",
+      "quote": "Fig 4 shows the outcomes of this test on data from 1,292 participants who reported 31,670 contacts in Germany as part of the POLYMOD study [1]."
+    },
+    {
+      "name": "POLYMOD contacts (Germany)",
+      "value": "31,670",
+      "quote": "Fig 4 shows the outcomes of this test on data from 1,292 participants who reported 31,670 contacts in Germany as part of the POLYMOD study [1]."
+    },
+    {
+      "name": "POLYMOD mean absolute difference (masked vs exact age)",
+      "value": "0.145",
+      "quote": "The contact intensities learned from the data with the exact age of contact and those learned from the data with age of contact masked into broad age bands were qualitatively very similar, and the mean absolute difference across each age-age gender-gender group was 0.145 in the context of a mean contact intensity of 0.120 in each age-age gender-gender group."
+    },
+    {
+      "name": "POLYMOD mean contact intensity",
+      "value": "0.120",
+      "quote": "The contact intensities learned from the data with the exact age of contact and those learned from the data with age of contact masked into broad age bands were qualitatively very similar, and the mean absolute difference across each age-age gender-gender group was 0.145 in the context of a mean contact intensity of 0.120 in each age-age gender-gender group."
+    },
+    {
+      "name": "Zimbabwe (Manicaland) participants",
+      "value": "1,122",
+      "quote": "We repeated this test on data from 1,122 participants from the Manicaland HIV/STD Prevention Study [31], a general population cohort study carried out since 1998 in Manicaland, the easternmost province of Zimbabwe."
+    },
+    {
+      "name": "Zimbabwe (Manicaland) contacts with exact age",
+      "value": "24,480",
+      "quote": "participants were asked to report on their social contacts, which were either physical or non-physical, in two-way conversations with three or more words in the physical presence of another person, and the exact age was reported for 24,480 contacts."
+    },
+    {
+      "name": "Zimbabwe mean absolute difference (masked vs exact age)",
+      "value": "0.179",
+      "quote": "The Bayesian rate consistency model generated again very similar estimates on the data with the age of contact masked into broad age bands as compared to the actual data with the exact age of contact known, and the mean absolute difference across each age-age gender-gender group was 0.179 in the context of a mean contact intensity of 0.125 in each age-age gender-gender group."
+    },
+    {
+      "name": "Zimbabwe mean contact intensity",
+      "value": "0.125",
+      "quote": "The Bayesian rate consistency model generated again very similar estimates on the data with the age of contact masked into broad age bands as compared to the actual data with the exact age of contact known, and the mean absolute difference across each age-age gender-gender group was 0.179 in the context of a mean contact intensity of 0.125 in each age-age gender-gender group."
+    },
+    {
+      "name": "HSGP runtime reduction over full-rank 2DGP",
+      "value": "15-fold",
+      "quote": "Using HSGPs, we reduced median runtimes by more than 15-fold while maintaining an accuracy close to that of full-rank 2DGP models."
+    },
+    {
+      "name": "Minimum effective sample size (MCMC)",
+      "value": "1892",
+      "quote": "The smallest effective sample size was 1892, and the R̂ convergence diagnostics were below 1.01, indicating that the Markov chains converged and mixed well [28, 29]."
+    },
+    {
+      "name": "R-hat convergence diagnostic threshold",
+      "value": "1.01",
+      "quote": "The smallest effective sample size was 1892, and the R̂ convergence diagnostics were below 1.01, indicating that the Markov chains converged and mixed well [28, 29]."
+    },
+    {
+      "name": "NUTS divergences as proportion of samples",
+      "value": "0.005%",
+      "quote": "We typically observed a small number of divergences in the NUTS algorithm, but these accounted for less than 0.005% of samples and were considered to be of no concern."
+    },
+    {
+      "name": "Excluded participants (missing own age/gender)",
+      "value": "0.3%",
+      "quote": "In this study, we excluded reports from 20 participants (0.3% of the total) who did not report their own age or gender, as these data are essential for our modelling framework."
+    },
+    {
+      "name": "Wave 2 new participants",
+      "value": "6.8%",
+      "quote": "Most participants in waves 2 and 3 had participated in wave 1, with only 6.8% and 16% of participants being new to the survey."
+    },
+    {
+      "name": "Wave 3 new participants",
+      "value": "16%",
+      "quote": "Most participants in waves 2 and 3 had participated in wave 1, with only 6.8% and 16% of participants being new to the survey."
+    },
+    {
+      "name": "Wave 4 remaining initial participants",
+      "value": "35.1%",
+      "quote": "The proportion dropped sharply in wave 4, where only 35.1% of initial participants remained."
+    },
+    {
+      "name": "Wave 4 first-time participants",
+      "value": "57.7%",
+      "quote": "Hence the majority (57.7%) of wave 4 participants were first-time participants."
+    },
+    {
+      "name": "Aggregate contact report truncation threshold (90th percentile)",
+      "value": "60",
+      "quote": "we truncated these at 60 (90th percentile) to remove the effects of extreme outliers."
+    },
+    {
+      "name": "MCMC warmup iterations",
+      "value": "500",
+      "quote": "Eight chains were run in parallel for 500 warmup iterations and 1000 iterations thereafter."
+    },
+    {
+      "name": "MCMC sampling iterations",
+      "value": "1000",
+      "quote": "Eight chains were run in parallel for 500 warmup iterations and 1000 iterations thereafter."
+    }
+  ],
+  "sections": [
+    "Abstract",
+    "Introduction",
+    "Methods",
+    "Results",
+    "Discussion",
+    "Conclusion",
+    "Acknowledgments",
+    "References"
+  ],
+  "tables": 1,
+  "confidence": 0.89,
+  "checks": [
+    "title found in text",
+    "DOI well-formed and present in text"
+  ],
+  "needs_review": [
+    {
+      "field": "results[19] Minimum effective sample size (MCMC)",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[20] R-hat convergence diagnostic threshold",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    }
+  ],
+  "reviewed": false,
+  "audit": []
+}

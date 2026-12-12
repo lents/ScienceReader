@@ -1,0 +1,295 @@
+{
+  "title": "Copy-Paste Language Models",
+  "authors": [
+    "Nathan Godey",
+    "Yoav Artzi"
+  ],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": "We pretrain models ranging from 135M to 1.7B parameters on up to 200B tokens across full-attention, sliding-window, hybrid and Gated DeltaNet backbones.",
+  "main_result": "CPLMs converge faster, reaching the final loss of their vanilla counterparts up to 2× faster, and improve perplexity at every scale and on every backbone, by 0.5–1.5 points on out-of-distribution FinePDFs documents at 1.7B scale.",
+  "results": [
+    {
+      "name": "In-context token repetition rate in FineWeb-Edu",
+      "value": "∼60%",
+      "quote": "∼60% of the tokens in FineWeb-Edu (Lozhkov et al., 2024), a popular pre-training corpus, already appear earlier in their 4k-token context."
+    },
+    {
+      "name": "CP head parameter overhead at 1.7B scale",
+      "value": "0.5%",
+      "quote": "The CP head adds two lightweight projection matrices and negligible parameter and compute overheads (resp. 0.5% and 3% at 1.7B scale, and below 1% of training throughput at 9B and 30B; Appendix B)."
+    },
+    {
+      "name": "CP head compute overhead at 1.7B scale",
+      "value": "3%",
+      "quote": "The CP head adds two lightweight projection matrices and negligible parameter and compute overheads (resp. 0.5% and 3% at 1.7B scale, and below 1% of training throughput at 9B and 30B; Appendix B)."
+    },
+    {
+      "name": "CPLM convergence speedup vs vanilla (Full/Hybrid, 1.7B)",
+      "value": "1.25×",
+      "quote": "reaching the final loss of vanilla models 1.25× faster in the Full and Hybrid attention setups, and 2× faster in the Sliding Window (SW) setup at 1.7B scale."
+    },
+    {
+      "name": "CPLM convergence speedup vs vanilla (SW, 1.7B)",
+      "value": "2×",
+      "quote": "reaching the final loss of vanilla models 1.25× faster in the Full and Hybrid attention setups, and 2× faster in the Sliding Window (SW) setup at 1.7B scale."
+    },
+    {
+      "name": "SW CPLM memory reduction factor vs full-attention LM at 4k tokens",
+      "value": "12×",
+      "quote": "The 1.7B SW CPLM matches the Full LM with 12× less memory at 4k tokens, as it only caches one copy key per token beyond its window."
+    },
+    {
+      "name": "NanoGPT speedrun record improvement",
+      "value": "11.3%",
+      "quote": "CPLMs improve on the prior NanoGPT speedrun (Jordan et al., 2024) record by 11.3%, achieving the largest architecture-centric speed-up – and second largest overall – since December 2024."
+    },
+    {
+      "name": "Zero-shot average accuracy, Full Vanilla, 1.7B (7 benchmarks)",
+      "value": "62.45",
+      "quote": "Table 1: Zero-shot accuracy (%) of our 1.7B base models (95k steps). Best of each pair in bold."
+    },
+    {
+      "name": "Zero-shot average accuracy, Full CPLM, 1.7B (7 benchmarks)",
+      "value": "63.06",
+      "quote": "Table 1: Zero-shot accuracy (%) of our 1.7B base models (95k steps). Best of each pair in bold."
+    },
+    {
+      "name": "Zero-shot average accuracy, SW Vanilla, 1.7B",
+      "value": "61.63",
+      "quote": "Table 1: Zero-shot accuracy (%) of our 1.7B base models (95k steps). Best of each pair in bold."
+    },
+    {
+      "name": "Zero-shot average accuracy, SW CPLM, 1.7B",
+      "value": "62.48",
+      "quote": "Table 1: Zero-shot accuracy (%) of our 1.7B base models (95k steps). Best of each pair in bold."
+    },
+    {
+      "name": "Zero-shot average accuracy, Hybrid Vanilla, 1.7B",
+      "value": "62.22",
+      "quote": "Table 1: Zero-shot accuracy (%) of our 1.7B base models (95k steps). Best of each pair in bold."
+    },
+    {
+      "name": "Zero-shot average accuracy, Hybrid CPLM, 1.7B",
+      "value": "62.59",
+      "quote": "Table 1: Zero-shot accuracy (%) of our 1.7B base models (95k steps). Best of each pair in bold."
+    },
+    {
+      "name": "SFT average score, Full Vanilla, 1.7B",
+      "value": "24.2",
+      "quote": "Table 2: Downstream results after Supervised Fine-Tuning on our 1.7B models. PPL: Tulu-3 val. and Nemotron3-SFT-Math-v4 perplexity. Evaluation details in Appendix D."
+    },
+    {
+      "name": "SFT average score, Full CPLM, 1.7B",
+      "value": "26.4",
+      "quote": "Table 2: Downstream results after Supervised Fine-Tuning on our 1.7B models. PPL: Tulu-3 val. and Nemotron3-SFT-Math-v4 perplexity. Evaluation details in Appendix D."
+    },
+    {
+      "name": "SFT average score, SW Vanilla, 1.7B",
+      "value": "18.9",
+      "quote": "Table 2: Downstream results after Supervised Fine-Tuning on our 1.7B models. PPL: Tulu-3 val. and Nemotron3-SFT-Math-v4 perplexity. Evaluation details in Appendix D."
+    },
+    {
+      "name": "SFT average score, SW CPLM, 1.7B",
+      "value": "24.0",
+      "quote": "Table 2: Downstream results after Supervised Fine-Tuning on our 1.7B models. PPL: Tulu-3 val. and Nemotron3-SFT-Math-v4 perplexity. Evaluation details in Appendix D."
+    },
+    {
+      "name": "SFT average score, Hybrid Vanilla, 1.7B",
+      "value": "24.3",
+      "quote": "Table 2: Downstream results after Supervised Fine-Tuning on our 1.7B models. PPL: Tulu-3 val. and Nemotron3-SFT-Math-v4 perplexity. Evaluation details in Appendix D."
+    },
+    {
+      "name": "SFT average score, Hybrid CPLM, 1.7B",
+      "value": "25.5",
+      "quote": "Table 2: Downstream results after Supervised Fine-Tuning on our 1.7B models. PPL: Tulu-3 val. and Nemotron3-SFT-Math-v4 perplexity. Evaluation details in Appendix D."
+    },
+    {
+      "name": "SFT math improvement for Full CPLM vs Vanilla (average points)",
+      "value": "+3.9",
+      "quote": "For mathematical tasks, CPLMs outperform their Vanilla baselines by +3.9 average points for full-attention models, and +7.9 for sliding window models."
+    },
+    {
+      "name": "SFT math improvement for SW CPLM vs Vanilla (average points)",
+      "value": "+7.9",
+      "quote": "For mathematical tasks, CPLMs outperform their Vanilla baselines by +3.9 average points for full-attention models, and +7.9 for sliding window models."
+    },
+    {
+      "name": "Synthetic long-context benchmark improvement over vanilla (average points)",
+      "value": "+7.5",
+      "quote": "our base 1.7B CPLMs outperform their vanilla counterparts on both synthetic tasks (Hsieh et al., 2024; Kuratov et al., 2024) by +7.5 average points, and on LongBench (Bai et al., 2024) by +4.1 average points."
+    },
+    {
+      "name": "LongBench improvement over vanilla (average points)",
+      "value": "+4.1",
+      "quote": "our base 1.7B CPLMs outperform their vanilla counterparts on both synthetic tasks (Hsieh et al., 2024; Kuratov et al., 2024) by +7.5 average points, and on LongBench (Bai et al., 2024) by +4.1 average points."
+    },
+    {
+      "name": "Needle-in-haystack average accuracy, Full Vanilla",
+      "value": "49.7",
+      "quote": "The gain is small for Full attention (49.7 →54.8), large for Hybrid 3:1 (58.2 →83.6), and very large for SW (14.3 →99.4)."
+    },
+    {
+      "name": "Needle-in-haystack average accuracy, Full CPLM",
+      "value": "54.8",
+      "quote": "The gain is small for Full attention (49.7 →54.8), large for Hybrid 3:1 (58.2 →83.6), and very large for SW (14.3 →99.4)."
+    },
+    {
+      "name": "Needle-in-haystack average accuracy, Hybrid Vanilla",
+      "value": "58.2",
+      "quote": "The gain is small for Full attention (49.7 →54.8), large for Hybrid 3:1 (58.2 →83.6), and very large for SW (14.3 →99.4)."
+    },
+    {
+      "name": "Needle-in-haystack average accuracy, Hybrid CPLM",
+      "value": "83.6",
+      "quote": "The gain is small for Full attention (49.7 →54.8), large for Hybrid 3:1 (58.2 →83.6), and very large for SW (14.3 →99.4)."
+    },
+    {
+      "name": "Needle-in-haystack average accuracy, SW Vanilla",
+      "value": "14.3",
+      "quote": "The gain is small for Full attention (49.7 →54.8), large for Hybrid 3:1 (58.2 →83.6), and very large for SW (14.3 →99.4)."
+    },
+    {
+      "name": "Needle-in-haystack average accuracy, SW CPLM",
+      "value": "99.4",
+      "quote": "The gain is small for Full attention (49.7 →54.8), large for Hybrid 3:1 (58.2 →83.6), and very large for SW (14.3 →99.4)."
+    },
+    {
+      "name": "LM head gradient norm lost",
+      "value": "99%",
+      "quote": "The LM heads lose over 99% of the gradient norm, in line with Godey & Artzi (2026)."
+    },
+    {
+      "name": "CP head gradient norm conserved at early positions",
+      "value": "85%",
+      "quote": "their smaller shape lets them conserve up to 85% of the gradient norm at early positions."
+    },
+    {
+      "name": "Induction head count in CPLM backbone at T=128",
+      "value": "4",
+      "quote": "CPLM backbones contain 4 induction heads at T=128, against 13–15 for vanilla models, and usually concentrate induction in a single sharp head."
+    },
+    {
+      "name": "CPLM training throughput vs vanilla at 1.7B",
+      "value": "97%",
+      "quote": "At 1.7B, CPLMs train at 97% of the vanilla throughput, and the gap closes with scale: at 9B and 30B, the difference is within 1%, i.e. at the level of run-to-run variation."
+    },
+    {
+      "name": "CP head cache size reduction factor vs full KV cache (HotpotQA)",
+      "value": "50×",
+      "quote": "these keys alone keep 90–97% of CPLM accuracy with a 50× smaller total cache than a full KV cache, whereas last-layer states with twice that memory fail (Section 3.4)."
+    },
+    {
+      "name": "CPLM improvement over vanilla, full CPLM (stop-gradient ablation, nats/token)",
+      "value": "0.031",
+      "quote": "The CPLM improves on the vanilla model by 0.031 nats per token (0.49 PPL), against 0.008 nats (0.12 PPL) with the stop-gradient, i.e. about 25% of the full effect."
+    },
+    {
+      "name": "Stop-gradient CPLM improvement over vanilla (nats/token)",
+      "value": "0.008",
+      "quote": "The CPLM improves on the vanilla model by 0.031 nats per token (0.49 PPL), against 0.008 nats (0.12 PPL) with the stop-gradient, i.e. about 25% of the full effect."
+    },
+    {
+      "name": "Fraction of CPLM benefit retained with stop-gradient",
+      "value": "25%",
+      "quote": "The CPLM improves on the vanilla model by 0.031 nats per token (0.49 PPL), against 0.008 nats (0.12 PPL) with the stop-gradient, i.e. about 25% of the full effect."
+    },
+    {
+      "name": "SpamLang top-1 accuracy for vanilla model at 512k vocabulary",
+      "value": "34%",
+      "quote": "As reported in Godey & Artzi (2026), vanilla models fail to reach strong performance for larger vocabularies (34% accuracy at 512k)."
+    }
+  ],
+  "sections": [
+    "Abstract",
+    "ABSTRACT",
+    "INTRODUCTION",
+    "METHOD",
+    "Ablations",
+    "RELATED WORK",
+    "CONCLUSION",
+    "ACKNOWLEDGEMENTS",
+    "REFERENCES",
+    "ABLATIONS",
+    "Method",
+    "Results.",
+    "Results.",
+    "Results.",
+    "Results."
+  ],
+  "tables": 16,
+  "confidence": 0.3,
+  "checks": [
+    "title found in text"
+  ],
+  "needs_review": [
+    {
+      "field": "sample_size",
+      "reason": "'We pretrain models ranging from 135M to 1.7B parameters on up to 200B tokens across full-attention, sliding-window, hybrid and Gated DeltaNet backbones.' not found in text",
+      "severity": "review"
+    },
+    {
+      "field": "results[7] Zero-shot average accuracy, Full Vanilla, 1.7B (7 benchmarks)",
+      "reason": "value '62.45' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[8] Zero-shot average accuracy, Full CPLM, 1.7B (7 benchmarks)",
+      "reason": "value '63.06' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[9] Zero-shot average accuracy, SW Vanilla, 1.7B",
+      "reason": "value '61.63' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[10] Zero-shot average accuracy, SW CPLM, 1.7B",
+      "reason": "value '62.48' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[11] Zero-shot average accuracy, Hybrid Vanilla, 1.7B",
+      "reason": "value '62.22' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[12] Zero-shot average accuracy, Hybrid CPLM, 1.7B",
+      "reason": "value '62.59' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[13] SFT average score, Full Vanilla, 1.7B",
+      "reason": "value '24.2' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[14] SFT average score, Full CPLM, 1.7B",
+      "reason": "value '26.4' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[15] SFT average score, SW Vanilla, 1.7B",
+      "reason": "value '18.9' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[16] SFT average score, SW CPLM, 1.7B",
+      "reason": "value '24.0' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[17] SFT average score, Hybrid Vanilla, 1.7B",
+      "reason": "value '24.3' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[18] SFT average score, Hybrid CPLM, 1.7B",
+      "reason": "value '25.5' not in its own quote",
+      "severity": "critical"
+    }
+  ],
+  "reviewed": false,
+  "audit": []
+}

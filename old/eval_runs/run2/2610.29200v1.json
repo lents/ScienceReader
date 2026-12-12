@@ -1,0 +1,202 @@
+{
+  "title": "NeuralSRender: G-Buffer Guided Video Diffusion for Sim-to-Real Rendering",
+  "authors": [
+    "Yipeng Lu",
+    "Youqi Liao",
+    "Zhenyu Wang",
+    "Yuning Peng",
+    "Zhen Dong"
+  ],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": null,
+  "main_result": "Training perception models on our translated videos instead of raw simulator renders improves detection AP50 on nuImages from 35.1 to 40.6 and segmentation mIoU on Cityscapes from 32.4 to 40.8.",
+  "results": [
+    {
+      "name": "Parameter overhead",
+      "value": "1.45%",
+      "quote": "NeuralSRender introduces only 1.45% parameter overhead and can be trained on consumer-grade GPUs with 24 GB of memory."
+    },
+    {
+      "name": "GPU memory requirement for training",
+      "value": "24 GB",
+      "quote": "NeuralSRender introduces only 1.45% parameter overhead and can be trained on consumer-grade GPUs with 24 GB of memory."
+    },
+    {
+      "name": "Detection AP50 on nuImages (render baseline)",
+      "value": "35.1",
+      "quote": "Training perception models on our translated videos instead of raw simulator renders improves detection AP50 on nuImages from 35.1 to 40.6 and segmentation mIoU on Cityscapes from 32.4 to 40.8."
+    },
+    {
+      "name": "Detection AP50 on nuImages (NeuralSRender)",
+      "value": "40.6",
+      "quote": "Training perception models on our translated videos instead of raw simulator renders improves detection AP50 on nuImages from 35.1 to 40.6 and segmentation mIoU on Cityscapes from 32.4 to 40.8."
+    },
+    {
+      "name": "Segmentation mIoU on Cityscapes (render baseline)",
+      "value": "32.4",
+      "quote": "Training perception models on our translated videos instead of raw simulator renders improves detection AP50 on nuImages from 35.1 to 40.6 and segmentation mIoU on Cityscapes from 32.4 to 40.8."
+    },
+    {
+      "name": "Segmentation mIoU on Cityscapes (NeuralSRender)",
+      "value": "40.8",
+      "quote": "Training perception models on our translated videos instead of raw simulator renders improves detection AP50 on nuImages from 35.1 to 40.6 and segmentation mIoU on Cityscapes from 32.4 to 40.8."
+    },
+    {
+      "name": "FVD on GenReal-City (Ours)",
+      "value": "979.69",
+      "quote": "TABLE II: QUANTITATIVE COMPARISON ON GENREAL-CITY AND GENREAL-CARLA."
+    },
+    {
+      "name": "FVD on GenReal-CARLA (Ours)",
+      "value": "599.71",
+      "quote": "TABLE II: QUANTITATIVE COMPARISON ON GENREAL-CITY AND GENREAL-CARLA."
+    },
+    {
+      "name": "VLM-BT on GenReal-City (Ours)",
+      "value": "0.2783",
+      "quote": "TABLE II: QUANTITATIVE COMPARISON ON GENREAL-CITY AND GENREAL-CARLA."
+    },
+    {
+      "name": "VLM-BT on GenReal-CARLA (Ours)",
+      "value": "0.2346",
+      "quote": "TABLE II: QUANTITATIVE COMPARISON ON GENREAL-CITY AND GENREAL-CARLA."
+    },
+    {
+      "name": "VRAM (Ours)",
+      "value": "13.67",
+      "quote": "TABLE II: QUANTITATIVE COMPARISON ON GENREAL-CITY AND GENREAL-CARLA."
+    },
+    {
+      "name": "FPS (Ours)",
+      "value": "0.598",
+      "quote": "TABLE II: QUANTITATIVE COMPARISON ON GENREAL-CITY AND GENREAL-CARLA."
+    },
+    {
+      "name": "LoRA rank",
+      "value": "32",
+      "quote": "We use AdamW with a weight decay of 1 × 10−4 and set the LoRA rank to 32 in both stages."
+    },
+    {
+      "name": "Stage I training epochs",
+      "value": "6",
+      "quote": "In Stage I, we jointly train the G-buffer projector Fproj and the Stage-I LoRA parameters ∆Wsyn on GenReal-City for 6 epochs."
+    },
+    {
+      "name": "Stage II training epochs",
+      "value": "2",
+      "quote": "In Stage II, we freeze Fproj and train a newly initialized set of LoRA parameters ∆Wreal on GenReal-DV for 2 epochs."
+    },
+    {
+      "name": "Total training duration",
+      "value": "five days",
+      "quote": "The whole training takes approximately five days on four RTX 4090 GPUs."
+    },
+    {
+      "name": "Detection AP on nuImages (render baseline)",
+      "value": "16.7",
+      "quote": "TABLE IV: PERCEPTION PERFORMANCE WITH DIFFERENT SYNTHETIC TRAINING DATA."
+    },
+    {
+      "name": "Detection AP on nuImages (NeuralSRender)",
+      "value": "19.4",
+      "quote": "TABLE IV: PERCEPTION PERFORMANCE WITH DIFFERENT SYNTHETIC TRAINING DATA."
+    },
+    {
+      "name": "Segmentation mAcc on Cityscapes (render baseline)",
+      "value": "42.3",
+      "quote": "TABLE IV: PERCEPTION PERFORMANCE WITH DIFFERENT SYNTHETIC TRAINING DATA."
+    },
+    {
+      "name": "Segmentation mAcc on Cityscapes (NeuralSRender)",
+      "value": "50.2",
+      "quote": "TABLE IV: PERCEPTION PERFORMANCE WITH DIFFERENT SYNTHETIC TRAINING DATA."
+    },
+    {
+      "name": "GenReal-City training videos",
+      "value": "1,795",
+      "quote": "TABLE I: DETAILED STATISTICS OF THE GENREAL DATASET."
+    },
+    {
+      "name": "GenReal-DV training videos",
+      "value": "5,819",
+      "quote": "TABLE I: DETAILED STATISTICS OF THE GENREAL DATASET."
+    }
+  ],
+  "sections": [
+    "Method",
+    "Method",
+    "Method",
+    "REFERENCES"
+  ],
+  "tables": 4,
+  "confidence": 0.3,
+  "checks": [
+    "title found in text"
+  ],
+  "needs_review": [
+    {
+      "field": "results[6] FVD on GenReal-City (Ours)",
+      "reason": "value '979.69' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[7] FVD on GenReal-CARLA (Ours)",
+      "reason": "value '599.71' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[8] VLM-BT on GenReal-City (Ours)",
+      "reason": "value '0.2783' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[9] VLM-BT on GenReal-CARLA (Ours)",
+      "reason": "value '0.2346' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[10] VRAM (Ours)",
+      "reason": "value '13.67' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[11] FPS (Ours)",
+      "reason": "value '0.598' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[16] Detection AP on nuImages (render baseline)",
+      "reason": "value '16.7' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[17] Detection AP on nuImages (NeuralSRender)",
+      "reason": "value '19.4' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[18] Segmentation mAcc on Cityscapes (render baseline)",
+      "reason": "value '42.3' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[19] Segmentation mAcc on Cityscapes (NeuralSRender)",
+      "reason": "value '50.2' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[20] GenReal-City training videos",
+      "reason": "value '1,795' not in its own quote",
+      "severity": "critical"
+    },
+    {
+      "field": "results[21] GenReal-DV training videos",
+      "reason": "value '5,819' not in its own quote",
+      "severity": "critical"
+    }
+  ],
+  "reviewed": false,
+  "audit": []
+}

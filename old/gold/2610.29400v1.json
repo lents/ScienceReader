@@ -1,0 +1,17 @@
+{
+  "done": true,
+  "split": "dev",
+  "title": "Direct Access to Nuclear Photon TMDs with In Situ Probes in Ultraperipheral Heavy-Ion Collisions",
+  "authors": ["Cong Li"],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": null,
+  "results": [
+    { "value": "3", "what": "tagged photon rapidity threshold" },
+    { "value": "35", "what": "minimum photon-lepton opening angle (degrees)" },
+    { "value": "1", "what": "central lepton rapidity requirement |y|<" }
+  ],
+  "also_ok": [],
+  "notes": ""
+}

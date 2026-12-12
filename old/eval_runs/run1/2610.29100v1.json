@@ -1,0 +1,99 @@
+{
+  "title": "MIXED SUMS OF INFINITE MULTIPLE ZETA-STAR VALUES WITH RESTRICTED INDICES",
+  "authors": [
+    "Jiangtao Li",
+    "Siyu Yang"
+  ],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": null,
+  "main_result": "We prove that η(Dq) + η(Tp) is an interval exactly when p ≤q; in that case it is [ζ⋆({q}∞) + 1, ∞).",
+  "results": [
+    {
+      "name": "minimum of D2 + T2",
+      "value": "3",
+      "quote": "One has D2 + T2 = [3, +∞)."
+    },
+    {
+      "name": "lower bound on left Newhouse bridge of initial gap of T2",
+      "value": "1/4",
+      "quote": "|G0| = 2 − ζ(2), |B0| = 2ζ(2) − 3, 1/4 < |B0| < |G0|."
+    },
+    {
+      "name": "small gap upper bound for D2",
+      "value": "1/4",
+      "quote": "Every gap G of D2 satisfies |G| < 1/4 or |G| ≥ δ > |G0|."
+    },
+    {
+      "name": "left presentation thickness lower bound for Tq (q ≥ 3)",
+      "value": "1/2",
+      "quote": "τL(Tq) ≥ 1/2, τR(Tq) ≥ βq, βq := (2q + 3q − 1)/((2q − 1)(3q − 1))."
+    },
+    {
+      "name": "diagonal case product inequality bound",
+      "value": "1",
+      "quote": "Moreover, 2cqβq > 1."
+    },
+    {
+      "name": "lower bound on ζ(2) used in proof",
+      "value": "13/8",
+      "quote": "The inequalities follow from the elementary bounds 13/8 < ζ(2) < 5/3, obtainable by finite sums and integral comparison."
+    },
+    {
+      "name": "upper bound on ζ(2) used in proof",
+      "value": "5/3",
+      "quote": "The inequalities follow from the elementary bounds 13/8 < ζ(2) < 5/3, obtainable by finite sums and integral comparison."
+    },
+    {
+      "name": "lower bound on ζ(3) used in proof",
+      "value": "19/16",
+      "quote": "The elementary bounds ζ(2) > 13/8 and ζ(3) > 19/16 give |G0| = 2 − ζ(2) < 3/8 < δ."
+    },
+    {
+      "name": "year of Hall's continued fraction sum result",
+      "value": "1947",
+      "quote": "Hall [6] proved in 1947 that F(4) + F(4) = R, F(4) · F(4) ⊃ [1, +∞)."
+    },
+    {
+      "name": "year of Cusick's continued fraction sum result",
+      "value": "1971",
+      "quote": "Cusick [5] proved in 1971 that G(2) + G(2) = R, G(2) · G(2) ⊃ [1, +∞)."
+    }
+  ],
+  "sections": [
+    "Abstract",
+    "1. Introduction",
+    "Acknowledgements",
+    "References"
+  ],
+  "tables": 0,
+  "confidence": 0.83,
+  "checks": [
+    "title found in text"
+  ],
+  "needs_review": [
+    {
+      "field": "results[1] lower bound on left Newhouse bridge of initial gap of T2",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[2] small gap upper bound for D2",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[3] left presentation thickness lower bound for Tq (q ≥ 3)",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    },
+    {
+      "field": "results[4] diagonal case product inequality bound",
+      "reason": "quote is not verbatim (likely from a table) - value itself is in the text; check the row",
+      "severity": "review"
+    }
+  ],
+  "reviewed": false,
+  "audit": []
+}

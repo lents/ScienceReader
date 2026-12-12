@@ -1,0 +1,4 @@
+{
+  "reasoning": "The claim states: 'the complexity of \"machine learning\" the prime distribution on the interval [1, N] is equivalent to learning an algorithmically random sequence.' This is a near-verbatim quote from the paper's 'Discussion and conclusions' section under 'Learning the prime distribution': 'Namely, the complexity of \"machine learning\" the prime distribution on the interval [1, N] is equivalent to learning an algorithmically random sequence.' Every word of the claim can be directly traced to this passage in the paper.",
+  "verdict": "PASS"
+}

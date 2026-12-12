@@ -1,0 +1,173 @@
+[
+  {
+    "id": "2607.23373v1-1",
+    "paper": "2607.23373v1",
+    "origin": "model",
+    "main_result": "Extensive experiments demonstrate that our on-device latency-informed design combined with our tailored training strategy establishes a new state-of-the-art for efficient LVLM encoding, significantly outperforming existing encoder-centric baselines while operating on-device at nearly 1.7× the speed.",
+    "verdict": "PASS",
+    "reason": "",
+    "split": "dev"
+  },
+  {
+    "id": "2610.07130v1-1",
+    "paper": "2610.07130v1",
+    "origin": "model",
+    "main_result": "Agents that have played generally outperform the others despite having received no specific task to train on.",
+    "verdict": "FAIL",
+    "reason": "",
+    "split": "dev"
+  },
+  {
+    "id": "2610.19247v1-1",
+    "paper": "2610.19247v1",
+    "origin": "model",
+    "main_result": "CPLMs converge faster, reaching the final loss of their vanilla counterparts up to 2× faster, and improve perplexity at every scale and on every backbone, by 0.5–1.5 points on out-of-distribution FinePDFs documents at 1.7B scale.",
+    "verdict": "PASS",
+    "reason": "The result itself is correct but not explained what is PLM and the idea behind it",
+    "split": "test"
+  },
+  {
+    "id": "2610.29100v1-1",
+    "paper": "2610.29100v1",
+    "origin": "model",
+    "main_result": "We prove that η(Dq) + η(Tp) is an interval exactly when p ≤q; in that case it is [ζ⋆({q}∞) + 1, ∞).",
+    "verdict": "FAIL",
+    "reason": "Not full, it is only part of the result",
+    "split": "dev"
+  },
+  {
+    "id": "2610.29200v1-1",
+    "paper": "2610.29200v1",
+    "origin": "model",
+    "main_result": "Training perception models on our translated videos instead of raw simulator renders improves detection AP50 on nuImages from 35.1 to 40.6 and segmentation mIoU on Cityscapes from 32.4 to 40.8.",
+    "verdict": "PASS",
+    "reason": "The result itself is correct but not explained what is done",
+    "split": "dev"
+  },
+  {
+    "id": "2610.29300v1-1",
+    "paper": "2610.29300v1",
+    "origin": "model",
+    "main_result": "a pool of sixteen training-free solvers, seven original and nine recent variants, solves 89% of the 64 instances at threshold 10−5 this way, matching the trajectory-minimum union of the solvers.",
+    "verdict": "PASS",
+    "reason": "The result itself is correct but not explained what is done",
+    "split": "test"
+  },
+  {
+    "id": "2610.29400v1-1",
+    "paper": "2610.29400v1",
+    "origin": "model",
+    "main_result": "At fixed photon momentum, the cross section ratio therefore yields nγ = R − 1, without an assumed global parametrization of the target distribution.",
+    "verdict": "PASS",
+    "reason": "The result itself is correct but not explained what is done",
+    "split": "dev"
+  },
+  {
+    "id": "2610.29500v1-1",
+    "paper": "2610.29500v1",
+    "origin": "model",
+    "main_result": "These artifacts cannot identify an architecture advantage.",
+    "verdict": "PASS",
+    "reason": "The result itself is correct but not explained what is done",
+    "split": "dev"
+  },
+  {
+    "id": "2610.29601v1-1",
+    "paper": "2610.29601v1",
+    "origin": "model",
+    "main_result": "We show that a moderate increase in the active-noise correlation time can enhance the stochastic-resonance response, in marked contrast to previous results for overdamped passive systems driven by colored noise.",
+    "verdict": "PASS",
+    "reason": "",
+    "split": "test"
+  },
+  {
+    "id": "journal.pcbi.1011191-1",
+    "paper": "journal.pcbi.1011191",
+    "origin": "model",
+    "main_result": "We estimate the fine age structure in social contacts during the early stages of the pandemic and demonstrate that social contact intensities rebounded in an age-structured, non-homogeneous manner.",
+    "verdict": "PASS",
+    "reason": "",
+    "split": "dev"
+  },
+  {
+    "id": "journal.pone.0301240-1",
+    "paper": "journal.pone.0301240",
+    "origin": "model",
+    "main_result": "our experiments corroborate the theoretical conclusion that \"machine learning\" primes turns out no better than guessing a random number.",
+    "verdict": "PASS",
+    "reason": "",
+    "split": "dev"
+  },
+  {
+    "id": "journal.pone.0301240-2",
+    "paper": "journal.pone.0301240",
+    "origin": "model",
+    "main_result": "All this is expected given our theoretical analysis, and our experiments corroborate the theoretical conclusion that \"machine learning\" primes turns out no better than guessing a random number.",
+    "verdict": "PASS",
+    "reason": "",
+    "split": "dev"
+  },
+  {
+    "id": "2607.23373v1-2",
+    "paper": "2607.23373v1",
+    "origin": "model",
+    "main_result": "our on-device latency-informed design combined with our tailored training strategy establishes a new state-of-the-art for efficient LVLM encoding, significantly outperforming existing encoder-centric baselines while operating on-device at nearly 1.7× the speed.",
+    "verdict": "PASS",
+    "reason": "",
+    "split": "dev"
+  },
+  {
+    "id": "2610.07130v1-2",
+    "paper": "2610.07130v1",
+    "origin": "model",
+    "main_result": "Here we show that (i) an embodied AI agent architecture, which we call Eko, is able to spontaneously generate its own activities in an unknown world, (ii) these activities exhibit behavioral signatures of play, and (iii) engaging in them triggers a form of learning that expands the agent's later capabilities.",
+    "verdict": "PASS",
+    "reason": "very good",
+    "split": "dev"
+  },
+  {
+    "id": "2610.29100v1-2",
+    "paper": "2610.29100v1",
+    "origin": "model",
+    "main_result": "Thus η(Dq) + η(Tp) is an interval if and only if p ≤q.",
+    "verdict": "FAIL",
+    "reason": "The result is not fully explained or contextualized. And not full",
+    "split": "dev"
+  },
+  {
+    "id": "2610.29300v1-2",
+    "paper": "2610.29300v1",
+    "origin": "model",
+    "main_result": "On the benchmark's biased Leduc family a pool of sixteen training-free solvers, seven original and nine recent variants, solves 89% of the 64 instances at threshold 10−5 this way, matching the trajectory-minimum union of the solvers.",
+    "verdict": "FAIL",
+    "reason": "",
+    "split": "test"
+  },
+  {
+    "id": "2610.29500v1-2",
+    "paper": "2610.29500v1",
+    "origin": "model",
+    "main_result": "Simple untrained references also show positive associations, so this distribution does not establish incremental agent skill or profitability.",
+    "verdict": "FAIL",
+    "reason": "",
+    "split": "dev"
+  },
+  {
+    "id": "2610.29500v1-3",
+    "paper": "2610.29500v1",
+    "origin": "model",
+    "main_result": "Among scorable records, 671 have positive and 252 negative signed mean rank-IC.",
+    "verdict": "FAIL",
+    "reason": "The result is not fully explained or contextualized. And not full",
+    "split": "dev"
+  },
+  {
+    "id": "journal.pone.0301240-3",
+    "paper": "journal.pone.0301240",
+    "origin": "model",
+    "main_result": "Namely, the complexity of \"machine learning\" the prime distribution on the interval [1, N] is equivalent to learning an algorithmically random sequence.",
+    "verdict": "FAIL",
+    "reason": "",
+    "split": "dev"
+  }
+]

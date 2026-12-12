@@ -1,0 +1,107 @@
+{
+  "title": "UltraViT: Latency-Optimized On-device Vision Encoder for Large Vision-Language Models",
+  "authors": [
+    "Ioannis Maniadis Metaxas",
+    "Adrian Bulat",
+    "Alberto Baldrati",
+    "Anestis Zaganidis",
+    "Yassine Ouali",
+    "Hyeonuk Kim",
+    "Georgios Tzimiropoulos"
+  ],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": null,
+  "main_result": "Extensive experiments demonstrate that our on-device latency-informed design combined with our tailored training strategy establishes a new state-of-the-art for efficient LVLM encoding, significantly outperforming existing encoder-centric baselines while operating on-device at nearly 1.7× the speed.",
+  "results": [
+    {
+      "name": "Speed improvement over FastViT",
+      "value": "1.7×",
+      "quote": "UltraViT operates nearly 1.7× faster than FastViT at a standard 512 × 512px resolution."
+    },
+    {
+      "name": "Speed improvement over SigLIP-400M",
+      "value": "19.1×",
+      "quote": "First, the newly proposed UltraViT vision encoder executes 19.1× faster during inference."
+    },
+    {
+      "name": "Token reduction factor",
+      "value": "16.0×",
+      "quote": "In addition to utilizing a highly efficient vision encoder, UltraVLM organically achieves a significant 16.0× reduction in the number of tokens without any external token reduction mechanisms."
+    },
+    {
+      "name": "TextVQA gain over FastVLM (retrained)",
+      "value": "+6.0%",
+      "quote": "UltraVLM outperforms FastVLM, across most benchmarks, achieving particularly large gains on challenging tasks such as TextVQA (+6.0%), DocVQA (+5.1%), and ChartQA (+6.2%), all while employing a much faster vision encoder (see also Sec. 5.4)."
+    },
+    {
+      "name": "DocVQA gain over FastVLM (retrained)",
+      "value": "+5.1%",
+      "quote": "UltraVLM outperforms FastVLM, across most benchmarks, achieving particularly large gains on challenging tasks such as TextVQA (+6.0%), DocVQA (+5.1%), and ChartQA (+6.2%), all while employing a much faster vision encoder (see also Sec. 5.4)."
+    },
+    {
+      "name": "ChartQA gain over FastVLM (retrained)",
+      "value": "+6.2%",
+      "quote": "UltraVLM outperforms FastVLM, across most benchmarks, achieving particularly large gains on challenging tasks such as TextVQA (+6.0%), DocVQA (+5.1%), and ChartQA (+6.2%), all while employing a much faster vision encoder (see also Sec. 5.4)."
+    },
+    {
+      "name": "Vision encoder share of total on-device inference time at 1024×1024",
+      "value": "50%",
+      "quote": "for a 1024x1024px image the visual feature extraction phase alone can account for nearly 50% (!) of the total end-to-end inference time on mobile devices."
+    },
+    {
+      "name": "Total training samples seen by UltraViT",
+      "value": "4.1B",
+      "quote": "UltraViT achieves state-of-the-art results while seeing approximately 3× fewer total training samples (4.1B vs. 13B) and processing nearly 10× fewer unique images (235M vs. 2B) compared to the contrastive distillation employed by FastVLM."
+    },
+    {
+      "name": "Unique images processed by UltraViT",
+      "value": "235M",
+      "quote": "UltraViT achieves state-of-the-art results while seeing approximately 3× fewer total training samples (4.1B vs. 13B) and processing nearly 10× fewer unique images (235M vs. 2B) compared to the contrastive distillation employed by FastVLM."
+    },
+    {
+      "name": "DocVQA gain over original FastVLM (more data)",
+      "value": "+4.1%",
+      "quote": "It also outperforms the original FastVLM despite FastVLM being trained with more than twice the amount of supervision during the LVLM fine-tuning phase (+4.1% on DocVQA, +2.9% on TextVQA, etc.)."
+    },
+    {
+      "name": "TextVQA gain over original FastVLM (more data)",
+      "value": "+2.9%",
+      "quote": "It also outperforms the original FastVLM despite FastVLM being trained with more than twice the amount of supervision during the LVLM fine-tuning phase (+4.1% on DocVQA, +2.9% on TextVQA, etc.)."
+    },
+    {
+      "name": "Dense pre-training dataset size",
+      "value": "150M",
+      "quote": "The model is trained on a randomly sampled subset of 150M examples from DataComp-1B [52]."
+    },
+    {
+      "name": "Generative pre-training dataset size",
+      "value": "85M",
+      "quote": "Initialized from the dense pre-trained weights, the model is trained for 1 epoch on the 85M data mix from [1]."
+    },
+    {
+      "name": "Supervised fine-tuning total samples",
+      "value": "7.1M",
+      "quote": "UltraVLM strictly follows the 3-stage training recipe of LLaVA-OV [24], utilizing a total of 7.1M samples: 4M OCR and captioning examples for Step 2, and 3.1M instructionally-guided examples for Step 3."
+    }
+  ],
+  "sections": [
+    "Abstract",
+    "Introduction",
+    "Related Work",
+    "Experiments",
+    "Method",
+    "Conclusion",
+    "References"
+  ],
+  "tables": 8,
+  "confidence": 0.95,
+  "checks": [
+    "title found in text",
+    "all 14 numeric results grounded in text"
+  ],
+  "needs_review": [],
+  "reviewed": false,
+  "audit": []
+}

@@ -1,0 +1,4 @@
+{
+  "reasoning": "The claim states: 'Among scorable records, 671 have positive and 252 negative signed mean rank-IC.' Looking at Table 3 in the paper, under 'Full frozen cohort under the corrected public evaluator': 'Positive mean rank-IC (of 923): 671' and 'Negative mean rank-IC (of 923): 252'. This matches the claim exactly. The paper also states in the abstract: 'Among scorable records, 671 have positive and 252 negative signed mean rank-IC.' The claim is directly supported.",
+  "verdict": "PASS"
+}

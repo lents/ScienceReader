@@ -1,0 +1,92 @@
+{
+  "title": "UltraViT: Latency-Optimized On-device Vision Encoder for Large Vision-Language Models",
+  "authors": [
+    "Ioannis Maniadis Metaxas",
+    "Adrian Bulat",
+    "Alberto Baldrati",
+    "Anestis Zaganidis",
+    "Yassine Ouali",
+    "Hyeonuk Kim",
+    "Georgios Tzimiropoulos"
+  ],
+  "year": 2026,
+  "doi": null,
+  "journal": "arXiv",
+  "sample_size": null,
+  "main_result": "Extensive experiments demonstrate that our on-device latency-informed design combined with our tailored training strategy establishes a new state-of-the-art for efficient LVLM encoding, significantly outperforming existing encoder-centric baselines while operating on-device at nearly 1.7× the speed.",
+  "results": [
+    {
+      "name": "UltraViT inference speed vs SigLIP-400M",
+      "value": "19.1×",
+      "quote": "the newly proposed UltraViT vision encoder executes 19.1× faster during inference."
+    },
+    {
+      "name": "UltraViT inference speed vs FastViT",
+      "value": "1.7×",
+      "quote": "UltraViT operates nearly 1.7× faster than FastViT at a standard 512 × 512px resolution."
+    },
+    {
+      "name": "UltraVLM token reduction vs SigLIP",
+      "value": "16.0×",
+      "quote": "In addition to utilizing a highly efficient vision encoder, UltraVLM organically achieves a significant 16.0× reduction in the number of tokens without any external token reduction mechanisms."
+    },
+    {
+      "name": "TextVQA improvement over re-trained FastVLM",
+      "value": "+6.0%",
+      "quote": "achieving particularly large gains on challenging tasks such as TextVQA (+6.0%), DocVQA (+5.1%), and ChartQA (+6.2%), all while employing a much faster vision encoder (see also Sec. 5.4)."
+    },
+    {
+      "name": "DocVQA improvement over re-trained FastVLM",
+      "value": "+5.1%",
+      "quote": "achieving particularly large gains on challenging tasks such as TextVQA (+6.0%), DocVQA (+5.1%), and ChartQA (+6.2%), all while employing a much faster vision encoder (see also Sec. 5.4)."
+    },
+    {
+      "name": "ChartQA improvement over re-trained FastVLM",
+      "value": "+6.2%",
+      "quote": "achieving particularly large gains on challenging tasks such as TextVQA (+6.0%), DocVQA (+5.1%), and ChartQA (+6.2%), all while employing a much faster vision encoder (see also Sec. 5.4)."
+    },
+    {
+      "name": "DocVQA improvement over original FastVLM",
+      "value": "+4.1%",
+      "quote": "It also outperforms the original FastVLM despite FastVLM being trained with more than twice the amount of supervision during the LVLM fine-tuning phase (+4.1% on DocVQA, +2.9% on TextVQA, etc.)."
+    },
+    {
+      "name": "TextVQA improvement over original FastVLM",
+      "value": "+2.9%",
+      "quote": "It also outperforms the original FastVLM despite FastVLM being trained with more than twice the amount of supervision during the LVLM fine-tuning phase (+4.1% on DocVQA, +2.9% on TextVQA, etc.)."
+    },
+    {
+      "name": "UltraViT total pre-training samples seen",
+      "value": "4.1B",
+      "quote": "UltraViT achieves state-of-the-art results while seeing approximately 3× fewer total training samples (4.1B vs. 13B) and processing nearly 10× fewer unique images (235M vs. 2B) compared to the contrastive distillation employed by FastVLM."
+    },
+    {
+      "name": "UltraViT unique pre-training images",
+      "value": "235M",
+      "quote": "UltraViT achieves state-of-the-art results while seeing approximately 3× fewer total training samples (4.1B vs. 13B) and processing nearly 10× fewer unique images (235M vs. 2B) compared to the contrastive distillation employed by FastVLM."
+    },
+    {
+      "name": "Vision encoder share of end-to-end inference time at 1024x1024px",
+      "value": "50%",
+      "quote": "for a 1024x1024px image the visual feature extraction phase alone can account for nearly 50% (!) of the total end-to-end inference time on mobile devices."
+    }
+  ],
+  "sections": [
+    "Abstract",
+    "Introduction",
+    "Related Work",
+    "Experiments",
+    "Method",
+    "Conclusion",
+    "References"
+  ],
+  "tables": 8,
+  "confidence": 0.95,
+  "checks": [
+    "title found in text",
+    "all 11 numeric results grounded in text"
+  ],
+  "needs_review": [],
+  "reviewed": false,
+  "audit": []
+}

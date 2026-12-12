@@ -1,0 +1,18 @@
+{
+  "done": false,
+  "split": "dev",
+  "title": "Is this machine playing?",
+  "authors": ["Nathan Cloos*", "Antonio Norelli*", "Daniel Durbin", "Jacob Andreas", "Daniela Rus", "Phillip Isola"],
+  "year": 2026,
+  "doi": null,
+  "journal": null,
+  "sample_size": null,
+  "results": [
+    {
+      "value": "30h",
+      "what": "time"
+    }
+  ],
+  "also_ok": [],
+  "notes": ""
+}
